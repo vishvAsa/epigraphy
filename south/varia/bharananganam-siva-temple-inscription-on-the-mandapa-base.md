@@ -3,24 +3,7 @@ title = "Bharananganam Siva temple inscription on the mandapa base (No. 83 of 11
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.bharananganam-siva-temple-inscription-on-the-mandapa-base`](https://indike.org/pramana/inp.epigraphy.south.varia.bharananganam-siva-temple-inscription-on-the-mandapa-base) · **Language:** `ml` · **Date:** 1528
+- **Published edition:** [No. 44 — Two inscriptions in the Siva temple at Bharananganam](/epigraphy/corpora/tas/v07/no_044_two_inscriptions_in_the_siva_temple_at_bharan/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-कॊल्लं ऎऴुन्नूऱऱ नालाण्ट पुळिन्तनत्तु तिटलचक्कि कणक्क मण्ट-
-
-[पं].
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-kollaṁ eḻunnūṟaṟa nālāṇṭa puḷintanattu tiṭalacakki kaṇakka maṇṭa-
-
-[paṁ].
-</details>
-
-<details open><summary>Translation (en) — English translation by Ayyar (1930)</summary>
-
-This maṇḍapa is the gift of Tiḍala-Śakki of Pulintanam, (made)in the Kollam year seven-hundred and four.
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v07/no_044_two_inscriptions_in_the_siva_temple_at_bharan" newLevelForH1="2"></div>

@@ -3,23 +3,7 @@ title = "Bādāmi: boulder inscription of obeisance to Jagadīśvara, Gaṇapati
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.badami-boulder-inscription-of-obeisance-to-jagadisvara`](https://indike.org/pramana/inp.epigraphy.deccan.varia.badami-boulder-inscription-of-obeisance-to-jagadisvara) · **Language:** `kn` · **Date:** 1549
+- **Published edition:** [No. 403 — (B. K. No. 21 of 1938-39)](/epigraphy/corpora/sii/v20/no_403_b_k_no_21_of_1938-39/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्री कं[थ] . . . ंपणनु जगदीश्वरगॆ
-
-गणाधिपतिगॆ नारायणगॆ निंतु नम(:)स्कारव
-
-माडुत्तलु यिधान
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrī kaṁ[tha] . . . ṁpaṇanu jagadīśvarage
-
-gaṇādhipatige nārāyaṇage niṁtu nama(:)skārava
-
-māḍuttalu yidhāna
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_403_b_k_no_21_of_1938-39" newLevelForH1="2"></div>

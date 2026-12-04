@@ -3,31 +3,7 @@ title = "Chennupalli Agraharam: on a stone lying in a field in Chennupalli Agrah
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.chennupalli-agraharam-on-a-stone-lying-in-a-field-in`](https://indike.org/pramana/inp.epigraphy.deccan.varia.chennupalli-agraharam-on-a-stone-lying-in-a-field-in) · **Language:** `te`
+- **Published edition:** [No. 779 — (A. R. No. 362 of 1915.)](/epigraphy/corpora/sii/v10/no_779_a_r_no_362_of_1915/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-सिद्धार्थिनामसंवत्सर
-
-फाल्गुण शु १ लु
-
-बल्लुलाखानुडु
-
-मसीदुकु यि-
-
-च्चिन मान्यं
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-siddhārthināmasaṁvatsara
-
-phālguṇa śu 1 lu
-
-ballulākhānuḍu
-
-masīduku yi-
-
-ccina mānyaṁ
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_779_a_r_no_362_of_1915" newLevelForH1="2"></div>

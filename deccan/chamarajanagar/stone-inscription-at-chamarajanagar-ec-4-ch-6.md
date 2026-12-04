@@ -3,15 +3,7 @@ title = "Stone inscription at Chamarajanagar (EC 4 Ch 6)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.chamarajanagar.stone-inscription-at-chamarajanagar-ec-4-ch-6`](https://indike.org/pramana/inp.epigraphy.deccan.chamarajanagar.stone-inscription-at-chamarajanagar-ec-4-ch-6) · **Language:** `kn` · **Date:** 1508
+- **Published edition:** [No. 6 — Copper plate inscription at Gaḷigekere .. .. ,,](/epigraphy/corpora/ec/v04/no_006_copper_plate_inscription_at_ga_igekere/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-१ स्वस्तिश्रीजयाभ्युद | यशालिवाहनशकवरुष १४३० | नॆय . . . . . . . . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-1 svastiśrījayābhyuda | yaśālivāhanaśakavaruṣa 1430 | neya . . . . . . . . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/ec/v04/no_006_copper_plate_inscription_at_ga_igekere" newLevelForH1="2"></div>

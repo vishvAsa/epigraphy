@@ -3,51 +3,7 @@ title = "Mulakaluru: on a stone built into the north wall of the temple of Mall�
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.velanandu-coda.mulakaluru-on-a-stone-built-into-the-north-wall-of-the`](https://indike.org/pramana/inp.epigraphy.deccan.velanandu-coda.mulakaluru-on-a-stone-built-into-the-north-wall-of-the) · **Language:** `te`
+- **Published edition:** [No. 237 — (A. R. No. 348 of 1915.)](/epigraphy/corpora/sii/v10/no_237_a_r_no_348_of_1915/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . मतिगंर्ड पर . . .
-
-. . परदारदर . . .
-
-. . गुणरतुन . . .
-
-. . न निश्चेष्टवन . . .
-
-. . श्रीमन्महामं . . .
-
-. . ळॊत्तुंगचोडगॊ . . .
-
-. . र्म्मुर्पुर्गवं . . .
-
-. . डुकु ब्रह्मिरॆड्डि . . .
-
-. . स्वर श्रीमहादेव . . .
-
-. . नकुं बॆट्टिन गॊ . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . matigaṁrḍa para . . .
-
-. . paradāradara . . .
-
-. . guṇaratuna . . .
-
-. . na niścēṣṭavana . . .
-
-. . śrīmanmahāmaṁ . . .
-
-. . ḷottuṁgacōḍago . . .
-
-. . rmmurpurgavaṁ . . .
-
-. . ḍuku brahmireḍḍi . . .
-
-. . svara śrīmahādēva . . .
-
-. . nakuṁ beṭṭina go . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_237_a_r_no_348_of_1915" newLevelForH1="2"></div>

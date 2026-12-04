@@ -3,39 +3,7 @@ title = "Umrāj fragment inscription of the 13th century A.D. (No. 350)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.umraj-fragment-inscription-of-the-13th-century-a-d-no-350`](https://indike.org/pramana/inp.epigraphy.deccan.varia.umraj-fragment-inscription-of-the-13th-century-a-d-no-350) · **Language:** `kn` · **Date:** 1250
+- **Published edition:** [No. 350 — (B.K. No. 82 of 1937-38)](/epigraphy/corpora/sii/v20/no_350_b_k_no_82_of_1937-38/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . . . . . . . . . . .
-
-श्री त्रिकूटदेवरिगॆ कॊट्टरु . . .
-
-. . दॊळगागि मुट्टरसनुं . . .
-
-. रननुं तम्म कम्मृतद . . .
-
-लु माणिकेश्वरद मत्त २० दे-
-
-वरिगॆ सौपर्ण्णद सभामं-
-
-टप[कॆ म २] वं कॊट्ट[रु] . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . . . . . . . . . . .
-
-śrī trikūṭadēvarige koṭṭaru . . .
-
-. . doḷagāgi muṭṭarasanuṁ . . .
-
-. rananuṁ tamma kammr̥tada . . .
-
-lu māṇikēśvarada matta 20 dē-
-
-varige sauparṇṇada sabhāmaṁ-
-
-ṭapa[ke ma 2] vaṁ koṭṭa[ru] . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_350_b_k_no_82_of_1937-38" newLevelForH1="2"></div>

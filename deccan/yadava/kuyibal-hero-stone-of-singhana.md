@@ -3,31 +3,7 @@ title = "Kuyibāḷ hero-stone of Siṅghaṇa"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.yadava.kuyibal-hero-stone-of-singhana`](https://indike.org/pramana/inp.epigraphy.deccan.yadava.kuyibal-hero-stone-of-singhana) · **Language:** `kn`
+- **Published edition:** [No. 214 — (B. K. No. 90 of 1938-39)](/epigraphy/corpora/sii/v20/no_214_b_k_no_90_of_1938-39/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीमतु यादवनारायण . . . . . . . .
-
-. . . . . चक्रवर्त्ति श्री सिंहणदेवरु . . . .
-
-. . . . द चैत्र सुद्ध ३ गु[रु] . . . . . .
-
-. . . . राय . . . . .
-
-. . . . रदव महा . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīmatu yādavanārāyaṇa . . . . . . . .
-
-. . . . . cakravartti śrī siṁhaṇadēvaru . . . .
-
-. . . . da caitra suddha 3 gu[ru] . . . . . .
-
-. . . . rāya . . . . .
-
-. . . . radava mahā . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_214_b_k_no_90_of_1938-39" newLevelForH1="2"></div>

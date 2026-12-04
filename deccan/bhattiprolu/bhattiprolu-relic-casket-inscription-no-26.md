@@ -3,15 +3,7 @@ title = "Bhattiprolu relic casket inscription No. 26"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.bhattiprolu.bhattiprolu-relic-casket-inscription-no-26`](https://indike.org/pramana/inp.epigraphy.deccan.bhattiprolu.bhattiprolu-relic-casket-inscription-no-26) · **Language:** `pra`
+- **Published edition:** [No. 26 — Ditto ditto, Plate IV](/epigraphy/corpora/ei/v02/no_026_ditto_ditto_plate_iv/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-बोधागोठिया धमवढनना दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-bodhāgoṭhiyā dhamavaḍhananā dānaṃ [|*]
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_026_ditto_ditto_plate_iv" newLevelForH1="2"></div>

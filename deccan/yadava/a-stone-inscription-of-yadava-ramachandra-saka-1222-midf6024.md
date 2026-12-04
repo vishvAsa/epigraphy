@@ -3,42 +3,7 @@ title = "A Stone Inscription OF Yadava Ramachandra; Saka 1222"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.yadava.a-stone-inscription-of-yadava-ramachandra-saka-1222-midf6024`](https://indike.org/pramana/inp.epigraphy.deccan.yadava.a-stone-inscription-of-yadava-ramachandra-saka-1222-midf6024) · **Language:** `sa` · **Date:** 1300
+- **Published edition:** [No. 44 — A STONE INSCRIPTION OF YADAVA RAMACHANDRA ; SAKA 1222](/epigraphy/corpora/ei/v23/no_044_a_stone_inscription_of_yadava_ramachandra_sak/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-ओं स्वस्ति श्री सकु(शक)संवत् १२२२ सा(शा)र्वरीसंवत्स(त्स)रे । स्रा(श्रा)-
-
-वणवदि ७ सोमे । अद्येह श्रीमत्प्रौढप्रतापचक्रव-
-
-र्तिश्रीरामचंद्रदेवविजयोदये तत्पादपद्मोपजीवी(वि)-
-
-महामंडलेस्व(श्व)रसकलसैन्याधिपतिपश्चिमस-
-
-मुद्राधिपतिश्री —ांगमदेवेनं(न) निरोपितकोंकण
-
-[अ]धिकारी(रि)श्रीजाइदेव —ांन श्रीरामदेवा(व)रा-
-
-ज्ये जंवलें वीनवुनिकोंकणसंबंधठाणा चादठ
-
-ं— आ पैंसावहिं घराचे आकृपाकरूंनिप्रसा-
-
-दिदैंत्त निकलुकें संबंध । अलण बाहेग्रामसुप-
-
-ली । तस्य आघाटनान् । पूर्वे घारवलीग्रामु(म) । प
-
-श्चिमे नदी । उत्तरे नदी । दक्षिणे नदी । एवं चतुरा-
-
-घि आघाटनान् । स(स्व)सीमापर्यंत तृणकाष्टोद-
-
-कोपेत सवृक्षमालाकुलनिधिनिक्षेपसहित महा-
-
-दोषविवर्जित करूंनि चंद्रसूर्युपेतं घरैसब-
-
-न्हिं बाहरेनपुत्रपौत्रीं भोगावा हागांउं । पालि-
-
-तापुठीन् । जो लोपी तेहाची माय गाढउ झंवें । मं-
-
-गलं माहाश्री सुभं भवतु ॥
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v23/no_044_a_stone_inscription_of_yadava_ramachandra_sak" newLevelForH1="2"></div>

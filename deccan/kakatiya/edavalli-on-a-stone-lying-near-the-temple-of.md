@@ -3,19 +3,7 @@ title = "Edavalli: on a stone lying near the temple of Kōdaṇḍarāmasvāmi i
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kakatiya.edavalli-on-a-stone-lying-near-the-temple-of`](https://indike.org/pramana/inp.epigraphy.deccan.kakatiya.edavalli-on-a-stone-lying-near-the-temple-of) · **Language:** `te`
+- **Published edition:** [No. 378 — (A. R. No. 321 of 1915.)](/epigraphy/corpora/sii/v10/no_378_a_r_no_321_of_1915/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-टि व्रितुलु गणपतिदेवमहाराजुलकु धर्म्मुवुगा चलिनंदिलि [आ]ने[टि] . कि ब र न १० ब[ललाडि]कि ख-
-
-. . ने . ख २ दॊनॆ आवन ख २.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-ṭi vritulu gaṇapatidēvamahārājulaku dharmmuvugā calinaṁdili [ā]nē[ṭi] . ki ba ra na 10 ba[lalāḍi]ki kha-
-
-. . nē . kha 2 done āvana kha 2.
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_378_a_r_no_321_of_1915" newLevelForH1="2"></div>

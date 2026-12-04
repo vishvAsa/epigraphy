@@ -3,20 +3,7 @@ title = "Sāñcī Stūpa I relic/railing label: gift of the monk Nadiguta (No. 5
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-the-monk-nadiguta`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-the-monk-nadiguta) · **Language:** `pra`
+- **Published edition:** [No. 58 — Inscription No. 58](/epigraphy/corpora/ei/v02/no_058_inscription_no_58/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-नदिगुतस दाना भिकुनो ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-nadigutasa dānā bhikuno [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“The gift of Nadiguta (Nandigupta), the monk.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_058_inscription_no_58" newLevelForH1="2"></div>

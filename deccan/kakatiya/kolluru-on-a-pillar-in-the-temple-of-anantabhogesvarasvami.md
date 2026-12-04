@@ -3,43 +3,7 @@ title = "Kolluru: on a pillar in the temple of Anantabhōgēśvarasvāmi, Kollū
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kakatiya.kolluru-on-a-pillar-in-the-temple-of-anantabhogesvarasvami`](https://indike.org/pramana/inp.epigraphy.deccan.kakatiya.kolluru-on-a-pillar-in-the-temple-of-anantabhogesvarasvami) · **Language:** `te` · **Date:** 1279
+- **Published edition:** [No. 447 — (A. R. No. 712 of 1920.)](/epigraphy/corpora/sii/v10/no_447_a_r_no_712_of_1920/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्री शकवर्षंबुलु १२०१ अगु नेंटि
-
-सोमग्रहणनिमित्तंबुन श्रीम-
-
-तु नरेंद्रीश्वरदेवर नित्यदीपानकु
-
-श्रीमन्महामंड लेश्वर काकति-
-
-य्य रुद्रदेवमहाराजुलकु-
-
-ं बुण्यमुगानु श्रीक्रिष्णवॆण्णान-
-
-दीतीरंबुन कॊल्लूरि अड्डवट्टनुं-
-
-खमुवलन नुं[चि] राजु . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrī śakavarṣaṁbulu 1201 agu nēṁṭi
-
-sōmagrahaṇanimittaṁbuna śrīma-
-
-tu narēṁdrīśvaradēvara nityadīpānaku
-
-śrīmanmahāmaṁḍa lēśvara kākati-
-
-yya rudradēvamahārājulaku-
-
-ṁ buṇyamugānu śrīkriṣṇaveṇṇāna-
-
-dītīraṁbuna kollūri aḍḍavaṭṭanuṁ-
-
-khamuvalana nuṁ[ci] rāju . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_447_a_r_no_712_of_1920" newLevelForH1="2"></div>

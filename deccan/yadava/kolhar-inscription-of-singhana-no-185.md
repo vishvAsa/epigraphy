@@ -3,27 +3,7 @@ title = "Kolhār inscription of Siṅghaṇa (No. 185)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.yadava.kolhar-inscription-of-singhana-no-185`](https://indike.org/pramana/inp.epigraphy.deccan.yadava.kolhar-inscription-of-singhana-no-185) · **Language:** `kn`
+- **Published edition:** [No. 185 — (B.K. No. 95 of 1929–30)](/epigraphy/corpora/sii/v15/no_185_b_k_no_95_of_1929_30/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीमतु यादवनारायण . . .
-
-चक्र[वत्तिर] श्री सिं[घ]णदेव-
-
-संवत्सरद वैशाख-
-
-ती पातदलि
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīmatu yādavanārāyaṇa . . .
-
-cakra[vattira] śrī siṁ[gha]ṇadēva-
-
-saṁvatsarada vaiśākha-
-
-tī pātadali
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v15/no_185_b_k_no_95_of_1929_30" newLevelForH1="2"></div>

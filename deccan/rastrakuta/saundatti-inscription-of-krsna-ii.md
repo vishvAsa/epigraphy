@@ -3,15 +3,7 @@ title = "Saundatti inscription of Kṛṣṇa II"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.rastrakuta.saundatti-inscription-of-krsna-ii`](https://indike.org/pramana/inp.epigraphy.deccan.rastrakuta.saundatti-inscription-of-krsna-ii) · **Language:** `sa` · **Date:** 875
+- **Published edition:** [No. 13 — SAUNDATTI, PARASGAD TALUK, BELGAUM DISTRICT](/epigraphy/corpora/sii/v20/no_013_saundatti_parasgad_taluk_belgaum_district/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-१ [स्य्म्बोल्
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-1 [Symbol
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_013_saundatti_parasgad_taluk_belgaum_district" newLevelForH1="2"></div>

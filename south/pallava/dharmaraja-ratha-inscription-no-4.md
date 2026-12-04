@@ -3,20 +3,7 @@ title = "Dharmarāja-ratha inscription, No. 4"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-4`](https://indike.org/pramana/inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-4) · **Language:** `sa`
+- **Published edition:** [No. 4 — Kuruspāl stone inscription of Sōmēśvaradēva](/epigraphy/corpora/ei/v10/no_004_kurusp_l_stone_inscription_of_s_m_varad_va/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[श्रो]मेघ: त्रैलोक्यवर्द्धन: विधि:
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[śro]megha: trailokyavarddhana: vidhi:
-</details>
-
-<details open><summary>Translation (en) — English translation by Hultzsch (1910)</summary>
-
-Śrīmēgha (the cloud (showering) wealth). Trailōkyavardhana (the bestower of prosperity on the three worlds). Vidhi.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_004_kurusp_l_stone_inscription_of_s_m_varad_va" newLevelForH1="2"></div>

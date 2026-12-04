@@ -3,20 +3,7 @@ title = "Dharmarāja-ratha inscription, No. 12"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-12`](https://indike.org/pramana/inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-12) · **Language:** `sa`
+- **Published edition:** [No. 12 — Amaunā plate of the Mahārāja Nandana](/epigraphy/corpora/ei/v10/no_012_amaun_plate_of_the_mah_r_ja_nandana/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-लळितः
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-laḻitaḥ
-</details>
-
-<details open><summary>Translation (en) — English translation by Hultzsch (1910)</summary>
-
-Laḷita (the charming).
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_012_amaun_plate_of_the_mah_r_ja_nandana" newLevelForH1="2"></div>

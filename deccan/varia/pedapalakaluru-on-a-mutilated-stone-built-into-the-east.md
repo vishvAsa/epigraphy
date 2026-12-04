@@ -3,67 +3,7 @@ title = "Pedapalakalūru, Vēṇugōpālasvāmi temple, east wall — gift of la
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.pedapalakaluru-on-a-mutilated-stone-built-into-the-east`](https://indike.org/pramana/inp.epigraphy.deccan.varia.pedapalakaluru-on-a-mutilated-stone-built-into-the-east) · **Language:** `te`
+- **Published edition:** [No. 238 — (A. R. No. 127 of 1917.)](/epigraphy/corpora/sii/v10/no_238_a_r_no_127_of_1917/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . मालवल . . . .
-
-. . मराशेंद्रचोडरा . . .
-
-मु . किस्नॆट्टि निवेद्यमुन-
-
-[कु] मुप्पुन चेऱुँ . . .
-
-कमऱु [तु] २ तॆन्निमि त्तमु
-
-भोगमुनकु नट्टिन्र-
-
-लनूरि ख ५ मद्दलि-
-
-कानि ख ३ मोकरिकि
-
-नलंगे तॆकु ख २ नूं
-
-नलक्ककु ख २ तॊंत्त-
-
-मु का[प]कु ख २ क्रॊ-
-
-कॊंडमार ख २ शे
-
-श ख २ नूर
-
-. . मेलु
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . mālavala . . . .
-
-. . marāśēṁdracōḍarā . . .
-
-mu . kisneṭṭi nivēdyamuna-
-
-[ku] muppuna cēṟum̐ . . .
-
-kamaṟu [tu] 2 tennimi ttamu
-
-bhōgamunaku naṭṭinra-
-
-lanūri kha 5 maddali-
-
-kāni kha 3 mōkariki
-
-nalaṁgē teku kha 2 nūṁ
-
-nalakkaku kha 2 toṁtta-
-
-mu kā[pa]ku kha 2 kro-
-
-koṁḍamāra kha 2 śē
-
-śa kha 2 nūra
-
-. . mēlu
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_238_a_r_no_127_of_1917" newLevelForH1="2"></div>

@@ -3,15 +3,7 @@ title = "Sāñchī Stūpa I inscription, No. 77"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-77`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-77) · **Language:** `pra`
+- **Published edition:** [No. 77 — Inscription No. 77](/epigraphy/corpora/ei/v02/no_077_inscription_no_77/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-— — — — भिखुनो दानं ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-— — — — bhikhuno dānaṃ [||*]
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_077_inscription_no_77" newLevelForH1="2"></div>

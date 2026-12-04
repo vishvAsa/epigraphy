@@ -23,5 +23,5 @@ unicode_script = "devanagari"
 <details open><summary>Translation (en) — English translation by Rice (1902)</summary>
 
 The great minister Birayya-daṇḍanâyaka made the southern face secure, with ornamentation.
-```
+'''
 </details>

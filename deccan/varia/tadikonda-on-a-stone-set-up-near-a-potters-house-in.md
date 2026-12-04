@@ -3,39 +3,7 @@ title = "Tadikonda: on a stone set up near a potter's house in Tāḍikoṇḍa,
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.tadikonda-on-a-stone-set-up-near-a-potters-house-in`](https://indike.org/pramana/inp.epigraphy.deccan.varia.tadikonda-on-a-stone-set-up-near-a-potters-house-in) · **Language:** `te` · **Date:** 1221
+- **Published edition:** [No. 267 — (A. R. No. 174 of 1917.)](/epigraphy/corpora/sii/v10/no_267_a_r_no_174_of_1917/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्रीशकवषण०बु-
-
-लु ११४३ गु
-
-चैत्र शुद्ध १५
-
-ताडिकॊंड मै-
-
-लारु देवरकु
-
-[मैल देव] . .
-
-पॆट्टिन सेनु न १०||
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrīśakavaṣaṇa0bu-
-
-lu 1143 gu
-
-caitra śuddha 15
-
-tāḍikoṁḍa mai-
-
-lāru dēvaraku
-
-[maila dēva] . .
-
-peṭṭina sēnu na 10||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_267_a_r_no_174_of_1917" newLevelForH1="2"></div>

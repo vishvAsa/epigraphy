@@ -3,43 +3,7 @@ title = "Nāvavalli, Nilīśvara temple, pillar — gift of a perpetual lamp, Ś
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.on-a-pillar-in-the-same-mandapa-no-696`](https://indike.org/pramana/inp.epigraphy.deccan.varia.on-a-pillar-in-the-same-mandapa-no-696) · **Language:** `te` · **Date:** 1144
+- **Published edition:** [No. 696 — Inscription No. 696](/epigraphy/corpora/sii/v10/no_696_inscription_no_696/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति शकाब्दंबुलु १०६६
-
-गु नेण्टि कुंथ . . . यु बु-
-
-धवारमुन नावपल्लि नीली-
-
-श्वरदेवरकु [म]त्तन ऎर्̆कुमंड-
-
-लिकुंडु पॆट्टिन अखण्णवर्ति दीप-
-
-विंकटै माड[५]न्नु . . . रिवारु
-
-[आचं]द्रार्कमु नडपंगलवा-
-
-[रु] . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śakābdaṁbulu 1066
-
-gu nēṇṭi kuṁtha . . . yu bu-
-
-dhavāramuna nāvapalli nīlī-
-
-śvaradēvaraku [ma]ttana er̆kumaṁḍa-
-
-likuṁḍu peṭṭina akhaṇṇavarti dīpa-
-
-viṁkaṭai māḍa[5]nnu . . . rivāru
-
-[ācaṁ]drārkamu naḍapaṁgalavā-
-
-[ru] . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_696_inscription_no_696" newLevelForH1="2"></div>

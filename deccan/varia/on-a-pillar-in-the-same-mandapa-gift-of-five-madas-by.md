@@ -3,51 +3,7 @@ title = "Niluṁjeṟvu, Nīlīśvara temple, pillar — gift of a lamp by Sūra
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.on-a-pillar-in-the-same-mandapa-gift-of-five-madas-by`](https://indike.org/pramana/inp.epigraphy.deccan.varia.on-a-pillar-in-the-same-mandapa-gift-of-five-madas-by) · **Language:** `te` · **Date:** 1118
+- **Published edition:** [No. 659 — (A. R. No. 657 of 1926.)](/epigraphy/corpora/sii/v10/no_659_a_r_no_657_of_1926/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति शकवरुषंबुलु १०४० यगु-
-
-नेट्टि मेषमासमुन शुक्ल पक्षमु-
-
-न १३यु सोमवारमु विषुवु-
-
-संक्रांतिनांडु निलुंजॆर्̆व्व
-
-नीलीश्वरदेवरकु वॆर्म्माडिराज
-
-महादेवि सूरम पॆट्टिन अ-
-
-खंडर्त्तिदिविय ऒक्कंटि-
-
-कि पॆ[ट्टु]माड ५ आचं-
-
-द्रार्र्कमुनकु कापाचरि
-
-व्रालु
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śakavaruṣaṁbulu 1040 yagu-
-
-nēṭṭi mēṣamāsamuna śukla pakṣamu-
-
-na 13yu sōmavāramu viṣuvu-
-
-saṁkrāṁtināṁḍu niluṁjer̆vva
-
-nīlīśvaradēvaraku vermmāḍirāja
-
-mahādēvi sūrama peṭṭina a-
-
-khaṁḍarttidiviya okkaṁṭi-
-
-ki pe[ṭṭu]māḍa 5 ācaṁ-
-
-drārrkamunaku kāpācari
-
-vrālu
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_659_a_r_no_657_of_1926" newLevelForH1="2"></div>

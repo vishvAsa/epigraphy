@@ -3,20 +3,7 @@ title = "Sāñchī Stūpa I railing inscription: gift of the female lay disciple
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-railing-inscription-gift-of-the-female-lay`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-railing-inscription-gift-of-the-female-lay) · **Language:** `pra`
+- **Published edition:** [No. 50 — Girnâr Aśoka inscription, Nos. XIII and XIV; from the same](/epigraphy/corpora/ei/v02/no_050_girn_r_a_oka_inscription_nos_xiii_and_xiv_fro/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-तिरिडपढ़ा नागाय उपासिकाय — —
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-tiriḍapar̤hā nāgāya upāsikāya — —
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“ (The gift) of the female lay disciple Nâgâ, from Tiriḍapada (Tiriḍapadra?).”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_050_girn_r_a_oka_inscription_nos_xiii_and_xiv_fro" newLevelForH1="2"></div>

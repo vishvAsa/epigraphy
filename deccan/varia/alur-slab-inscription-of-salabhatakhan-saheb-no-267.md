@@ -3,43 +3,7 @@ title = "Ālūr slab inscription of Salabhatakhān Sāheb (No. 267)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.alur-slab-inscription-of-salabhatakhan-saheb-no-267`](https://indike.org/pramana/inp.epigraphy.deccan.varia.alur-slab-inscription-of-salabhatakhan-saheb-no-267) · **Language:** `kn` · **Date:** 1549
+- **Published edition:** [No. 267 — Inscription No. 267](/epigraphy/corpora/sii/v15/no_267_inscription_no_267/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-सलभत खा -
-
-नॆसाहिबरु आ -
-
-लूर देवणगौड -
-
-गॆ कुदुरॆ सतिगॆ यिळुवा -
-
-ग तोट विनाति कॊटु सतिगयवन पावतॆ
-
-हुरु[णा]ल कॊट
-
-यिदॆ नडसदॆ तपिदवगॆ कतॆ
-
-. . . . . . . . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-salabhata khā -
-
-nesāhibaru ā -
-
-lūra dēvaṇagauḍa -
-
-ge kudure satige yiḷuvā -
-
-ga tōṭa vināti koṭu satigayavana pāvate
-
-huru[ṇā]la koṭa
-
-yide naḍasade tapidavage kate
-
-. . . . . . . . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v15/no_267_inscription_no_267" newLevelForH1="2"></div>

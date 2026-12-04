@@ -3,20 +3,7 @@ title = "Bharaut relief label: Kinnara-jātaka (No. 12)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.bharhut.bharaut-relief-label-kinnara-jataka-no-12`](https://indike.org/pramana/inp.epigraphy.central.bharhut.bharaut-relief-label-kinnara-jataka-no-12) · **Language:** `pra` · **Date:** -100
+- **Published edition:** [No. 12 — The Fortune-teller’s Daughter ... 45](/epigraphy/corpora/ia/v21/no_012_the_fortune-teller_s_daughter_45/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-किनर-ज्âतकं.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Kinara-jâtakaṁ.
-</details>
-
-<details open><summary>Translation (en) — English translation by Hultzsch (1892)</summary>
-
-The Kiṁnara jâtaka.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ia/v21/no_012_the_fortune-teller_s_daughter_45" newLevelForH1="2"></div>

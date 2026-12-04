@@ -3,14 +3,7 @@ title = "Buddhist Inscriptions in Swat - B"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.northwest.swat.buddhist-inscriptions-in-swat-b`](https://indike.org/pramana/inp.epigraphy.northwest.swat.buddhist-inscriptions-in-swat-b) · **Language:** `sa`
+- **Published edition:** [No. 13 — THREE BUDDHIST INSCRIPTIONS IN SWAT](/epigraphy/corpora/ei/v04/no_013_three_buddhist_inscriptions_in_swat/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[सव्वं] पापस्याकरणं कु [शल]-
-
-स्यो [प] संपदा [।] स्वचित्त [व्य] व [दा] नं
-
-च एतहु [छानु] शासनम् [॥]
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v04/no_013_three_buddhist_inscriptions_in_swat" newLevelForH1="2"></div>

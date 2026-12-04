@@ -3,35 +3,7 @@ title = "Masulipatnam: on a pillar in the temple of Rāmaliṅgēśvara at Masul
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.masulipatnam-on-a-pillar-in-the-temple-of-ramalingesvara-at`](https://indike.org/pramana/inp.epigraphy.deccan.varia.masulipatnam-on-a-pillar-in-the-temple-of-ramalingesvara-at) · **Language:** `te`
+- **Published edition:** [No. 229 — Inscription No. 229](/epigraphy/corpora/sii/v10/no_229_inscription_no_229/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-टशाल यैन चोडपांड्यवु-
-
-रमुन श्री [मदुविश्वे]श्वर मह देव-
-
-रकु यड . तिनुपोतिसॆट्टि अखंड
-
-दीपमुन निंदुलसानि मु[न्नू]व्वुँ -
-
-रवनमुनं बॆट्टिनकुलोत्तुंग
-
-मा ५
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-ṭaśāla yaina cōḍapāṁḍyavu-
-
-ramuna śrī [maduviśvē]śvara maha dēva-
-
-raku yaḍa . tinupōtiseṭṭi akhaṁḍa
-
-dīpamuna niṁdulasāni mu[nnū]vvum̐ -
-
-ravanamunaṁ beṭṭinakulōttuṁga
-
-mā 5
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_229_inscription_no_229" newLevelForH1="2"></div>

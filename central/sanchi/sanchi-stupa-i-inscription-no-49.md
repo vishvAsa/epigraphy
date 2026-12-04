@@ -3,20 +3,7 @@ title = "Sanchi Stupa I Inscription, No. 49"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-49`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-49) · **Language:** `pra`
+- **Published edition:** [No. 49 — Inscription No. 49](/epigraphy/corpora/ei/v02/no_049_inscription_no_49/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-चुं[व]मोरगिरिनो गामस द[त्]न ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-cuṃ[va]moragirino gāmasa da[T]na [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-The gift of the village of Chuṁvamoragiri (?)
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_049_inscription_no_49" newLevelForH1="2"></div>

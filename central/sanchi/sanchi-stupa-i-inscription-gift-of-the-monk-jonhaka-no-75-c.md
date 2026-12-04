@@ -3,20 +3,7 @@ title = "Sāñchi Stūpa I inscription: gift of the monk Jonhaka (No. 75 = C. 15
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-gift-of-the-monk-jonhaka-no-75-c`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-gift-of-the-monk-jonhaka-no-75-c) · **Language:** `pra`
+- **Published edition:** [No. 75 — Inscription No. 75](/epigraphy/corpora/ei/v02/no_075_inscription_no_75/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-जोन्हकस भिकुनो दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-jonhakasa bhikuno dānaṃ [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-“The gift of the monk Jonhaka (Jyotsnaka).”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_075_inscription_no_75" newLevelForH1="2"></div>

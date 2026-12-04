@@ -3,20 +3,7 @@ title = "Sanchi Stupa I Inscription, No. 44"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-44`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-44) · **Language:** `pra`
+- **Published edition:** [No. 44 — Ditto	ditto,	No. VI; from the same](/epigraphy/corpora/ei/v02/no_044_ditto_ditto_no_vi_from_the_same/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-इसिदतय भिखुनिय दन ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-isidataya bhikhuniya dana [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-The gift of the nun Isidatâ (Ṛishidatta).
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_044_ditto_ditto_no_vi_from_the_same" newLevelForH1="2"></div>

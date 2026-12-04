@@ -3,23 +3,7 @@ title = "Jakkali hero-stone inscription of Vijayāditya-Bhaṭāra"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.badami-calukya.jakkali-hero-stone-inscription-of-vijayaditya-bhatara`](https://indike.org/pramana/inp.epigraphy.deccan.badami-calukya.jakkali-hero-stone-inscription-of-vijayaditya-bhatara) · **Language:** `kn`
+- **Published edition:** [No. 3 — Inscription No. 3](/epigraphy/corpora/sii/v11/no_003_inscription_no_3/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[स्वस्ति]। वि]जयादित्यभटाररा पृथि-
-
-राज्यंगॆयॆ जक्किल्लियामे[लि] . .
-
-[या]दित्यनॆ ट्टंदॊडॆ ऊरऱिविनॊळॆ
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[svasti][|*] vi]jayādityabhaṭārarā pr̥thi-
-
-rājyaṁgeye jakkilliyāmē[li] . .
-
-[yā]dityane ṭṭaṁdoḍe ūraṟivinoḷe
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v11/no_003_inscription_no_3" newLevelForH1="2"></div>

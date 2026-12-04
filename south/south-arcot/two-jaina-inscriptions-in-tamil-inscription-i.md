@@ -3,27 +3,7 @@ title = "Two Jaina Inscriptions IN Tamil - Inscription I"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.south-arcot.two-jaina-inscriptions-in-tamil-inscription-i`](https://indike.org/pramana/inp.epigraphy.south.south-arcot.two-jaina-inscriptions-in-tamil-inscription-i) · **Language:** `ta` · **Date:** 950
+- **Published edition:** [No. 28 — TWO JAINA INSCRIPTIONS IN TAMIL](/epigraphy/corpora/ei/v29/no_028_two_jaina_inscriptions_in_tamil/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति । श्रीवेलि
-
-कॊङ्गरैयर्
-
-पुत्तडिगळ्
-
-शॆय्वित्त तेवारम् ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Svasti [|*] Śrīvēli
-
-Koṅgaraiyar
-
-Puttaḍigaḷ
-
-śeyvitta tēvāram [||*]
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v29/no_028_two_jaina_inscriptions_in_tamil" newLevelForH1="2"></div>

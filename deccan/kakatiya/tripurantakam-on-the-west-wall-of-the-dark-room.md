@@ -3,27 +3,7 @@ title = "Tripurāntakam, Tripurāntakēśvara temple, west wall — Gaṇapatide
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kakatiya.tripurantakam-on-the-west-wall-of-the-dark-room`](https://indike.org/pramana/inp.epigraphy.deccan.kakatiya.tripurantakam-on-the-west-wall-of-the-dark-room) · **Language:** `te` · **Date:** 1266
+- **Published edition:** [No. 407 — (A. R. No. 207 of 1905.)](/epigraphy/corpora/sii/v10/no_407_a_r_no_207_of_1905/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीशकवरुषंबुलु ११८८ अगु नेंटि क्षयनंवत्सर चैत्र ब ३
-
-गु| नांटि मॆमनंटमणि कालमुन स्वस्ति श्रीमन्महाराजाधिरा-
-
-ज चलमर्त्तुगंड मूडुरायजग[द]ळ काकतीयगणपतिदेवम-
-
-हाराजपादपद्मोपजीवि
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīśakavaruṣaṁbulu 1188 agu nēṁṭi kṣayanaṁvatsara caitra ba 3
-
-gu| nāṁṭi memanaṁṭamaṇi kālamuna svasti śrīmanmahārājādhirā-
-
-ja calamarttugaṁḍa mūḍurāyajaga[da]ḷa kākatīyagaṇapatidēvama-
-
-hārājapādapadmōpajīvi
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_407_a_r_no_207_of_1905" newLevelForH1="2"></div>

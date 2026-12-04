@@ -3,20 +3,7 @@ title = "Sāñcī Stūpa I relic/railing label: gift of Bhichhuka (No. 56 = C. 1
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-bhichhuka-no-56-c`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-bhichhuka-no-56-c) · **Language:** `pra`
+- **Published edition:** [No. 56 — Inscription No. 56](/epigraphy/corpora/ei/v02/no_056_inscription_no_56/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-भिछुकस पाडानियस दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-bhichukasa pāḍāniyasa dānaṃ [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“The gift of Bhichhuka (Bhikshuka), inhabitant of Pâḍâna.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_056_inscription_no_56" newLevelForH1="2"></div>

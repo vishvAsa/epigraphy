@@ -3,31 +3,7 @@ title = "Kurabalakota: on a slab standing in a field to the south of Kurubalakō
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.kurabalakota-on-a-slab-standing-in-a-field-to-the-south-of`](https://indike.org/pramana/inp.epigraphy.deccan.varia.kurabalakota-on-a-slab-standing-in-a-field-to-the-south-of) · **Language:** `te`
+- **Published edition:** [No. 626 — (A. R. No. 301 of 1922.)](/epigraphy/corpora/sii/v10/no_626_a_r_no_301_of_1922/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति [श्रीग]ण्डस[ज्क]लिय्य
-
-मऱन्दि कॊऱनडिप्पिबी_
-
-रॆय वल्लॆनप्पयेळुवान्द्रु
-
-सोडुशतोड पॊडिच्चि वीरलो_
-
-क म्मेगॆ
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti [śrīga]ṇḍasa[jka]liyya
-
-maṟandi koṟanaḍippibī_
-
-reya vallenappayēḷuvāndru
-
-sōḍuśatōḍa poḍicci vīralō_
-
-ka mmēge
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_626_a_r_no_301_of_1922" newLevelForH1="2"></div>

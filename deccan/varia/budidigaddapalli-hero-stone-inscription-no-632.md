@@ -3,27 +3,7 @@ title = "Būḍidigaḍḍapalli hero-stone inscription (No. 632)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.budidigaddapalli-hero-stone-inscription-no-632`](https://indike.org/pramana/inp.epigraphy.deccan.varia.budidigaddapalli-hero-stone-inscription-no-632) · **Language:** `te`
+- **Published edition:** [No. 632 — (A. R. No. 797 of 1917.)](/epigraphy/corpora/sii/v10/no_632_a_r_no_797_of_1917/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्रीमहेन्द्रविक्रमान[र]विमाऱु[का]पि . .
-
-मगन्जु वु[द्र]लि वु[रु]वान्जु [का]पि
-
-अनृन्जु [ल]नु अरिवरजमुन्जु अनन्जु
-
-[दिव्वि]यम्मुव्वॆगुण . . पॊडुचि पडियॆ ||
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrīmahēndravikramāna[ra]vimāṟu[kā]pi . .
-
-maganju vu[dra]li vu[ru]vānju [kā]pi
-
-anr̥nju [la]nu arivarajamunju ananju
-
-[divvi]yammuvveguṇa . . poḍuci paḍiye ||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_632_a_r_no_797_of_1917" newLevelForH1="2"></div>

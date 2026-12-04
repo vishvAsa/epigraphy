@@ -3,20 +3,7 @@ title = "Musānagar brick inscription"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.north.varia.musanagar-brick-inscription`](https://indike.org/pramana/inp.epigraphy.north.varia.musanagar-brick-inscription) · **Language:** `pra` · **Date:** -50
+- **Published edition:** [No. 21 — Musanagar Brick Inscription . . . . . . . . . 118](/epigraphy/corpora/ei/v30/no_021_musanagar_brick_inscription_118/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . . . . . बेके अश्ववातायनिपुतस देवमितस अश्वमेर्ध(धः)
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . . . . . beke Aśvavātāyaniputasa Devamitasa aśvamerdha(dhaḥ)
-</details>
-
-<details open><summary>Translation (en) — English translation by Altekar (1953)</summary>
-
-The horse-sacrifice of Devamitra, son of Aśvavātāyanī, (performed at) . . . . . . beka.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v30/no_021_musanagar_brick_inscription_118" newLevelForH1="2"></div>

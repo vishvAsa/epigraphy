@@ -3,15 +3,7 @@ title = "Banavāsi wall inscription (No. 395)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.banavasi.banavasi-wall-inscription-no-395`](https://indike.org/pramana/inp.epigraphy.deccan.banavasi.banavasi-wall-inscription-no-395) · **Language:** `kn` · **Date:** 1549
+- **Published edition:** [No. 395 — (B. K. No. 136 of 1935-36)](/epigraphy/corpora/sii/v20/no_395_b_k_no_136_of_1935-36/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-१ [@] अंकण मूरु | [@] | [@] बनवासॆ स्थळद वडेरुगळ
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-1 [@] aṁkaṇa mūru | [@] | [@] banavāse sthaḷada vaḍērugaḷa
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_395_b_k_no_136_of_1935-36" newLevelForH1="2"></div>

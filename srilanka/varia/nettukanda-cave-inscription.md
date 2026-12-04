@@ -3,24 +3,7 @@ title = "Nettukanda cave inscription"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.srilanka.varia.nettukanda-cave-inscription`](https://indike.org/pramana/inp.epigraphy.srilanka.varia.nettukanda-cave-inscription) · **Language:** `pra`
+- **Published edition:** [No. 2 — No. 3](/epigraphy/corpora/ia/v06/no_002_no_3/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-परुमक wएलु पुतन लेणे अगत अनगत
-
-छतुदिश शगश:
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Parumaka Welu putana leṇe agata anagata
-
-chatudiśa śagaśa:
-</details>
-
-<details open><summary>Translation (en) — English translation by Goldschmidt (1877)</summary>
-
-“The cave of the sons of the Brâhmaṇ Welu [is given] to the priesthood in the four quarters of the world, present and absent.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ia/v06/no_002_no_3" newLevelForH1="2"></div>

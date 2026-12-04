@@ -3,35 +3,7 @@ title = "Taḍavalgā inscription (B. K. No. 72 of 1937-38)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.tadavalga-inscription-b-k-no-72-of-1937-38`](https://indike.org/pramana/inp.epigraphy.deccan.varia.tadavalga-inscription-b-k-no-72-of-1937-38) · **Language:** `kn` · **Date:** 1449
+- **Published edition:** [No. 387 — (B. K. No. 72 of 1937-38)](/epigraphy/corpora/sii/v20/no_387_b_k_no_72_of_1937-38/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-यिंडि-
-
-य हॊ-
-
-लदल-
-
-यिव[त्तु]
-
-म[त्त]रु
-
-सर्व्वनमस्य
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-yiṁḍi-
-
-ya ho-
-
-ladala-
-
-yiva[ttu]
-
-ma[tta]ru
-
-sarvvanamasya
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_387_b_k_no_72_of_1937-38" newLevelForH1="2"></div>

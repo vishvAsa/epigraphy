@@ -3,20 +3,7 @@ title = "On the northern wall of the central shrine"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.on-the-northern-wall-of-the-central-shrine`](https://indike.org/pramana/inp.epigraphy.south.varia.on-the-northern-wall-of-the-central-shrine) · **Language:** `ta`
+- **Published edition:** [No. 2 — On the northern wall of the central shrine](/epigraphy/corpora/tas/v06/no_002_on_the_northern_wall_of_the_central_shrine/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-हसि स्री [|∗] कङ्कैकॊण्टचॊऴ तमिऴप्पल्लवरैयऩ् ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-hasi srī [|∗] kaṅkaikoṇṭacoḻa tamiḻappallavaraiyaṉ [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Ayyar (1927)</summary>
-
-Hail ! Prosperity ! Gaṅgaikoṇḍaśōḻa-Tamiḻap-Pallavaraiyaṇ.
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v06/no_002_on_the_northern_wall_of_the_central_shrine" newLevelForH1="2"></div>

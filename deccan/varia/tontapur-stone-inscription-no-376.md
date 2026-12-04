@@ -3,23 +3,7 @@ title = "Tōṇṭāpūr stone inscription (No. 376)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.tontapur-stone-inscription-no-376`](https://indike.org/pramana/inp.epigraphy.deccan.varia.tontapur-stone-inscription-no-376) · **Language:** `kn` · **Date:** 1349
+- **Published edition:** [No. 376 — (B. K. No. 87 of 1937-38)](/epigraphy/corpora/sii/v20/no_376_b_k_no_87_of_1937-38/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[स्य्म्बॊल्] श्रीमत् नायिमेश्वर देव-
-
-र हॊलद पडुवण मे-
-
-रॆय शासन कल्लु ||
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[Symbol] śrīmat nāyimēśvara dēva-
-
-ra holada paḍuvaṇa mē-
-
-reya śāsana kallu ||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_376_b_k_no_87_of_1937-38" newLevelForH1="2"></div>

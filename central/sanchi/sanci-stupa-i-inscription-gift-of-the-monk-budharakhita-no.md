@@ -3,20 +3,7 @@ title = "Sāñcī Stūpa I inscription: gift of the monk Budharakhita (No. 71 = 
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-inscription-gift-of-the-monk-budharakhita-no`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-inscription-gift-of-the-monk-budharakhita-no) · **Language:** `pra`
+- **Published edition:** [No. 71 — Inscription No. 71](/epigraphy/corpora/ei/v02/no_071_inscription_no_71/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-बुधरखितस भिकुनो दानं एजावतस ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-budharakhitasa bhikuno dānaṃ ejāvatasa [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-“The gift of the monk Budharakhita (Buddharakshita), the Ejâvata.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_071_inscription_no_71" newLevelForH1="2"></div>

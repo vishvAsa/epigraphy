@@ -3,47 +3,7 @@ title = "Musalimaḍugu, Krishṇa temple, slab fragment — Kākatiya record (N
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kakatiya.musalimadugu-on-a-fragment-of-a-slab-lying-behind-the`](https://indike.org/pramana/inp.epigraphy.deccan.kakatiya.musalimadugu-on-a-fragment-of-a-slab-lying-behind-the) · **Language:** `te`
+- **Published edition:** [No. 392 — (A. R. No. 424 of 1926.)](/epigraphy/corpora/sii/v10/no_392_a_r_no_424_of_1926/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . श्वरश्रीस्वयंभु
-
-. . रायवराह
-
-. . काकतिय्य
-
-. . भुसंगतावि
-
-. . सहस्रानुं
-
-. . ंडंगा
-
-. . युजकु
-
-. . श्शब्दा
-
-. . र.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . śvaraśrīsvayaṁbhu
-
-. . rāyavarāha
-
-. . kākatiyya
-
-. . bhusaṁgatāvi
-
-. . sahasrānuṁ
-
-. . ṁḍaṁgā
-
-. . yujaku
-
-. . śśabdā
-
-. . ra.
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_392_a_r_no_424_of_1926" newLevelForH1="2"></div>

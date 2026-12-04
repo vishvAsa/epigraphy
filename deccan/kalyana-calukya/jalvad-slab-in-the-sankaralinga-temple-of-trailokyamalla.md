@@ -3,55 +3,7 @@ title = "Jālvāḍ slab in the Śaṅkaraliṅga temple of Trailōkyamalla (Sō
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kalyana-calukya.jalvad-slab-in-the-sankaralinga-temple-of-trailokyamalla`](https://indike.org/pramana/inp.epigraphy.deccan.kalyana-calukya.jalvad-slab-in-the-sankaralinga-temple-of-trailokyamalla) · **Language:** `kn` · **Date:** 1055
+- **Published edition:** [No. 43 — (B. K. No. 31 of 1936-37)](/epigraphy/corpora/sii/v20/no_043_b_k_no_31_of_1936-37/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीमत्त्रैळोक्यमल्ल . . . . . . . . .
-
-[वि]जयराज्य . . . . . . . . . . . .
-
-मिरॆ || . . . . . . . . . .
-
-. . . . . र्जसदिं . . . . . . .
-
-. . . . यना . . . . .
-
-. . . . . . ब्राह्मण . . . .
-
-. . . . . . . . .
-
-. . . . . . . कोललु बि .
-
-. . . . . . . . रिय निवेस-
-
-. . . . . . . . मनॆय निवेशना
-
-to 19 Badly worn out and damaged
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīmattraiḷōkyamalla . . . . . . . . .
-
-[vi]jayarājya . . . . . . . . . . . .
-
-mire || . . . . . . . . . .
-
-. . . . . rjasadiṁ . . . . . . .
-
-. . . . yanā . . . . .
-
-. . . . . . brāhmaṇa . . . .
-
-. . . . . . . . .
-
-. . . . . . . kōlalu bi .
-
-. . . . . . . . riya nivēsa-
-
-. . . . . . . . maneya nivēśanā
-
-to 19 Badly worn out and damaged
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_043_b_k_no_31_of_1936-37" newLevelForH1="2"></div>

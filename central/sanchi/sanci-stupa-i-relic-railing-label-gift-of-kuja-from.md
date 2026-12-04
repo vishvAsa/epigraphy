@@ -3,20 +3,7 @@ title = "Sāñcī Stūpa I relic/railing label: gift of Kuja- from Taṁbalama�
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-kuja-from`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-kuja-from) · **Language:** `pra`
+- **Published edition:** [No. 60 — Inscription No. 60](/epigraphy/corpora/ei/v02/no_060_inscription_no_60/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-तंबलमडा कुज — दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-taṃbalamaḍā kuja — dānaṃ [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“The gift of Kuja—(?) from Taṁbalamaḍa.”(?)
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_060_inscription_no_60" newLevelForH1="2"></div>

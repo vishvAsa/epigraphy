@@ -3,24 +3,7 @@ title = "No. 28 (liii. 8 b)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.unlocated.varia.no-28-liii-8-b`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.no-28-liii-8-b) · **Language:** `pra`
+- **Published edition:** [No. 28 — H.—A.D. 1698](/epigraphy/corpora/ia/v21/no_028_h_a_d_1698/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-पाटलिपुता नागसेनाय कोडि-
-
-यानिया दानं.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Pāṭaliputā Nāgasenāya Koḍi-
-
-yāniyā dānaṁ.
-</details>
-
-<details open><summary>Translation (en) — English translation by Temple (1892)</summary>
-
-The gift of Nâgasênâ, a Kôḍyânî, from Pâṭaliputra.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ia/v21/no_028_h_a_d_1698" newLevelForH1="2"></div>

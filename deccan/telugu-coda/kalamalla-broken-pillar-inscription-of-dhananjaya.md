@@ -3,63 +3,7 @@ title = "Kalamalla broken pillar inscription of Dhanañjaya"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.telugu-coda.kalamalla-broken-pillar-inscription-of-dhananjaya`](https://indike.org/pramana/inp.epigraphy.deccan.telugu-coda.kalamalla-broken-pillar-inscription-of-dhananjaya) · **Language:** `te`
+- **Published edition:** [No. 607 — (A. R. No. 380 of 1904.)](/epigraphy/corpora/sii/v10/no_607_a_r_no_380_of_1904/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . . [परा]-
-
-आ धन[ं]ज-
-
-यु[ण्डु] रेना-
-
-[ण्डु] एळन
-
-चिऱुंबूरि
-
-रेवणकालु . . .
-
-[प]र्̆ऱनूरता . . .
-
-अधिर्का . . .
-
-[वा]रु . . .
-
-तॊ १४ दमगॆद्.
-
-. . . *
-
-. . . .
-
-मुदुडु [एकु] . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . . [parā]-
-
-ā dhana[ṁ]ja-
-
-yu[ṇḍu] rēnā-
-
-[ṇḍu] ēḷana
-
-ciṟuṁbūri
-
-rēvaṇakālu . . .
-
-[pa]r̆ṟanūratā . . .
-
-adhirkā . . .
-
-[vā]ru . . .
-
-to 14 Damaged.
-
-. . . *
-
-. . . .
-
-muduḍu [ēku] . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_607_a_r_no_380_of_1904" newLevelForH1="2"></div>

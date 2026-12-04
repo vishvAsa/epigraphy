@@ -3,19 +3,7 @@ title = "Tripurāntakam, temple dark room, north wall base — gift of cows, Śa
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kondapadumati.tripurantakam-on-the-base-of-the-north-wall-second-tier-of`](https://indike.org/pramana/inp.epigraphy.deccan.kondapadumati.tripurantakam-on-the-base-of-the-north-wall-second-tier-of) · **Language:** `te` · **Date:** 1250
+- **Published edition:** [No. 329 — (A. R. No. 226 of 1905.)](/epigraphy/corpora/sii/v10/no_329_a_r_no_226_of_1905/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्री शुभशकवरुषंबुलु ११७२ अगुनेटि साधारणसंवत्सरमु विषुवुसं-
-
-ंक्रांतिनिमित्त
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrī śubhaśakavaruṣaṁbulu 1172 agunēṭi sādhāraṇasaṁvatsaramu viṣuvusaṁ-
-
-ṁkrāṁtinimitta
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_329_a_r_no_226_of_1905" newLevelForH1="2"></div>

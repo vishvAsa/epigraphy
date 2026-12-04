@@ -3,35 +3,7 @@ title = "Banavāsi pillar in the Pārvatī shrine in the compound of Madhukēśv
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.sode.banavasi-pillar-in-the-parvati-shrine-in-the-compound-of`](https://indike.org/pramana/inp.epigraphy.deccan.sode.banavasi-pillar-in-the-parvati-shrine-in-the-compound-of) · **Language:** `kn` · **Date:** 1549
+- **Published edition:** [No. 255 — (B. K. No. 125 of 1935-36)](/epigraphy/corpora/sii/v20/no_255_b_k_no_125_of_1935-36/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्री नंदॆनवरुष वसं-
-
-तदॆलिंदु शुवारदॆलि निलॆय मु-
-
-ंटपवंनु नंदिश्रीमधुलिंगन हॊ-
-
-ंदिह पार्वतिय दयदि स्वीकरिसुव-
-
-दु ||१|| श्री सोदॆ सदाशिवराजे-
-
-ंद्रर बंनाह श्री श्री श्री श्री श्री ||
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrī naṁdenavaruṣa vasaṁ-
-
-tadeliṁdu śuvāradeli nileya mu-
-
-ṁṭapavaṁnu naṁdiśrīmadhuliṁgana ho-
-
-ṁdiha pārvatiya dayadi svīkarisuva-
-
-du ||1|| śrī sōde sadāśivarājē-
-
-ṁdrara baṁnāha śrī śrī śrī śrī śrī ||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_255_b_k_no_125_of_1935-36" newLevelForH1="2"></div>

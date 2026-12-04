@@ -3,23 +3,7 @@ title = "Lakshmēśvar pedestal inscription of the time of Chāuṇḍarāya"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.lakshmesvar-pedestal-inscription-of-the-time-of-chaundaraya`](https://indike.org/pramana/inp.epigraphy.deccan.varia.lakshmesvar-pedestal-inscription-of-the-time-of-chaundaraya) · **Language:** `sa` · **Date:** 1200
+- **Published edition:** [No. 315 — Inscription No. 315](/epigraphy/corpora/sii/v20/no_315_inscription_no_315/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[स्य्म्बोल्] मल्ला[ं*]बामल्लयोर्न्नाम्मा लक्ष्मीनारायणं
-
-परं । चांडराय[:*] प्रतिष्ठाप्य कृतकृत्यो(त्यो)भव-
-
-त्स(द्ध೵)ते ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[SYMBOL] mallā[ṃ*]bāmallayornnāmmā lakṣmīnārāyaṇaṃ
-
-paraṃ | cāṃḍarāya[:*] pratiṣṭhāpya kṛtakṛtyo(tyo)bhava-
-
-tsa(ddha೵)te ||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_315_inscription_no_315" newLevelForH1="2"></div>

@@ -3,20 +3,7 @@ title = "Sāñcī Stūpa I relic/railing label: gift of the monk Saṁdhāna (No
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-the-monk-samdhana`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-the-monk-samdhana) · **Language:** `pra`
+- **Published edition:** [No. 54 — Inscription No. 54](/epigraphy/corpora/ei/v02/no_054_inscription_no_54/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-संधनस भिकु दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-saṃdhanasa bhiku dānaṃ [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“The gift of the monk Saṁdhâna.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_054_inscription_no_54" newLevelForH1="2"></div>

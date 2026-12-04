@@ -3,20 +3,7 @@ title = "Fragment inscription (No. 491 of 1913)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.unlocated.varia.fragment-inscription-no-491-of-1913`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.fragment-inscription-no-491-of-1913) · **Language:** `pra`
+- **Published edition:** [No. 26 — A Note on the Bezwada Pillar Inscription of Yuddhamalla . . . 364](/epigraphy/corpora/ei/v15/no_026_a_note_on_the_bezwada_pillar_inscription_of_y/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. . . [छ]छुलि-स[ं*]घाय . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. . . [cha]chuli-sa[ṁ*]ghāya . . .
-</details>
-
-<details open><summary>Translation (en) — English translation by Krishna Sastri (1920)</summary>
-
-‘. . . to the brotherhood . . . chachuli.’
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v15/no_026_a_note_on_the_bezwada_pillar_inscription_of_y" newLevelForH1="2"></div>

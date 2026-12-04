@@ -3,19 +3,7 @@ title = "Epigraphic Notes - IX. Lüders' List No. 1078"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.pune.epigraphic-notes-ix-luders-list-no-1078`](https://indike.org/pramana/inp.epigraphy.deccan.pune.epigraphic-notes-ix-luders-list-no-1078) · **Language:** `pra`
+- **Published edition:** [No. 39 — EPIGRAPHIC NOTES](/epigraphy/corpora/ei/v24/no_039_epigraphic_notes/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-नाडस व[ढ]नायस.
-
-भोगवतस गाभो दानं.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Nāḍasa Va[ḍha]nāyasa.
-
-Bhogavatasa gābho dānaṁ.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v24/no_039_epigraphic_notes" newLevelForH1="2"></div>

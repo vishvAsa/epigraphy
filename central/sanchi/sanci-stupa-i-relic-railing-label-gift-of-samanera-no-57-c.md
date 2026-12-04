@@ -3,24 +3,7 @@ title = "Sāñcī Stūpa I relic/railing label: gift of Sāmanera (No. 57 = C. 1
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-samanera-no-57-c`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-samanera-no-57-c) · **Language:** `pra`
+- **Published edition:** [No. 57 — Inscription No. 57](/epigraphy/corpora/ei/v02/no_057_inscription_no_57/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-सामनेरस अबेय-
-
-कस सेठिनो दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-sāmanerasa abeya-
-
-kasa seṭhino dānaṃ [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“The gift of Sâmanera, the Abeyaka Sheṭh.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_057_inscription_no_57" newLevelForH1="2"></div>

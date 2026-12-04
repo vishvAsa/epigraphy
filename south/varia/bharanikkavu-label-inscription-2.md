@@ -3,19 +3,7 @@ title = "Bharanikkavu label inscription 2"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.bharanikkavu-label-inscription-2`](https://indike.org/pramana/inp.epigraphy.south.varia.bharanikkavu-label-inscription-2) · **Language:** `ta`
+- **Published edition:** [No. 28 — A few label inscriptions from Bharanikkavu.](/epigraphy/corpora/tas/v07-2/no_028_a_few_label_inscriptions_from_bharanikkavu/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-२ यॊकिच्चुररिल् नम्पऩ्
-
-अणैञ्च पॆरुमाळ्
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-2 yokiccuraril nampaṉ
-
-aṇaiñca perumāḷ
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v07-2/no_028_a_few_label_inscriptions_from_bharanikkavu" newLevelForH1="2"></div>

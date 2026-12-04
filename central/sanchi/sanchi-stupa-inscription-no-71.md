@@ -3,15 +3,7 @@ title = "Sāñchī Stūpa inscription No. 71"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-inscription-no-71`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-inscription-no-71) · **Language:** `pra`
+- **Published edition:** [No. 71 — Inscription No. 71](/epigraphy/corpora/ei/v02/no_071_inscription_no_71/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-— — — तय सगिरेयिकाय धम — — [सक]सय दानं ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-— — — taya sagireyikāya dhama — — [saka]saya dānaṃ [||*]
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_071_inscription_no_71" newLevelForH1="2"></div>

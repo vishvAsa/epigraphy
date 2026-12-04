@@ -3,15 +3,7 @@ title = "Epigraphic Notes - Vii. Additional Prākrit Inscriptions from Nāgārju
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.guntur.epigraphic-notes-vii-additional-prakrit-inscriptions-from`](https://indike.org/pramana/inp.epigraphy.deccan.guntur.epigraphic-notes-vii-additional-prakrit-inscriptions-from) · **Language:** `pra`
+- **Published edition:** [No. 39 — EPIGRAPHIC NOTES](/epigraphy/corpora/ei/v24/no_039_epigraphic_notes/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-ल्.१० ब्[ओ]धिसिरि.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-L.10 B[o]dhisiri.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v24/no_039_epigraphic_notes" newLevelForH1="2"></div>

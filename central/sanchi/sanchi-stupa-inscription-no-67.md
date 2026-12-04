@@ -3,20 +3,7 @@ title = "Sanchi Stupa inscription (No. 67)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-inscription-no-67`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-inscription-no-67) · **Language:** `pra`
+- **Published edition:** [No. 67 — Inscription No. 67](/epigraphy/corpora/ei/v02/no_067_inscription_no_67/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-विपुलस भि[खु]नो [दा]नं ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-vipulasa bhi[khu]no [dā]naṃ [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-The gift of the monk Vipula.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_067_inscription_no_67" newLevelForH1="2"></div>

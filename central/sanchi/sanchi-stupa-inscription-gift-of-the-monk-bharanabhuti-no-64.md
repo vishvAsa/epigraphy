@@ -3,20 +3,7 @@ title = "Sanchi Stupa inscription: gift of the monk Bharaṇabhūti (No. 64)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-inscription-gift-of-the-monk-bharanabhuti-no-64`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-inscription-gift-of-the-monk-bharanabhuti-no-64) · **Language:** `pra`
+- **Published edition:** [No. 64 — Inscription No. 64](/epigraphy/corpora/ei/v02/no_064_inscription_no_64/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-भ[र]णभूतिनो भिखुनो दानं ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-bha[ra]ṇabhūtino bhikhuno dānaṃ [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-The gift of the monk Bharaṇabhûti (?) (Bharaṇîbhuti).
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_064_inscription_no_64" newLevelForH1="2"></div>

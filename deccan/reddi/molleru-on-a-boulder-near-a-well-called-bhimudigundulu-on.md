@@ -3,35 +3,7 @@ title = "Molleru: on a boulder near a well called Bhīmuḍiguṇḍulu, on the 
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.reddi.molleru-on-a-boulder-near-a-well-called-bhimudigundulu-on`](https://indike.org/pramana/inp.epigraphy.deccan.reddi.molleru-on-a-boulder-near-a-well-called-bhimudigundulu-on) · **Language:** `te`
+- **Published edition:** [No. 578 — (A. R. No. 238 of 1924.)](/epigraphy/corpora/sii/v10/no_578_a_r_no_238_of_1924/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-. प्पुलहनुम तव्विंचिना[डु]
-
-काटमरॆड्डि
-
-वेमारॆडिकि [नु]-
-
-धर्मार्थमुगानु
-
-तव्विंचिन वेमसमु-
-
-द्रमु
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-. ppulahanuma tavviṁcinā[ḍu]
-
-kāṭamareḍḍi
-
-vēmāreḍiki [nu]-
-
-dharmārthamugānu
-
-tavviṁcina vēmasamu-
-
-dramu
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_578_a_r_no_238_of_1924" newLevelForH1="2"></div>

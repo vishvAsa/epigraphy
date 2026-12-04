@@ -3,15 +3,7 @@ title = "Śiva temple step inscription (No. 618)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.siva-temple-step-inscription-no-618`](https://indike.org/pramana/inp.epigraphy.deccan.varia.siva-temple-step-inscription-no-618) · **Language:** `te`
+- **Published edition:** [No. 618 — Inscription No. 618](/epigraphy/corpora/sii/v10/no_618_inscription_no_618/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[श्री आरु]वैत्रिभुवणसिंगंबु
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[śrī āru]vaitribhuvaṇasiṁgaṁbu
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_618_inscription_no_618" newLevelForH1="2"></div>

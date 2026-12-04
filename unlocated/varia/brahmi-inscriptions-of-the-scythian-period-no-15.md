@@ -3,15 +3,7 @@ title = "Brahmi Inscriptions of the Scythian Period - No. 15"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.unlocated.varia.brahmi-inscriptions-of-the-scythian-period-no-15`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.brahmi-inscriptions-of-the-scythian-period-no-15) · **Language:** `sa`
+- **Published edition:** [No. 23 — New Brāhmī inscriptions of the Scythian Period](/epigraphy/corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-गोशालस्य धिता मित्राये [दनम्*].
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Gōśālasya dhitā Mitrāyē [danam*].
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period" newLevelForH1="2"></div>

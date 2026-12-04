@@ -3,19 +3,7 @@ title = "Nāchnē-kī-talāī stone inscription of the Mahārāja Pṛithivīsh�
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.vakataka.nachne-ki-talai-stone-inscription-of-the-maharaja`](https://indike.org/pramana/inp.epigraphy.central.vakataka.nachne-ki-talai-stone-inscription-of-the-maharaja) · **Language:** `sa`
+- **Published edition:** [No. 53 — Inscription No. 53](/epigraphy/corpora/cii/v03/no_053_inscription_no_53/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-वाकाटकानां महाराज-श्री(श्रि)-पृथिविषेण ......
-
-व्या(प्)घ्र(प्)
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Vākāṭakānāṁ mahārāja-śrī(śri)-Pṛthiviṣeṇa ......
-
-Vyā(P)ghra(P)
-</details>
+<div class="js_include" url="/epigraphy/corpora/cii/v03/no_053_inscription_no_53" newLevelForH1="2"></div>

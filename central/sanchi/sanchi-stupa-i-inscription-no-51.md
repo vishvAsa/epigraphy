@@ -3,24 +3,7 @@ title = "Sanchi Stupa I Inscription, No. 51"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-51`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-no-51) · **Language:** `pra`
+- **Published edition:** [No. 51 — Inscription No. 51](/epigraphy/corpora/ei/v02/no_051_inscription_no_51/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-धमरसिरिय उपसिक-
-
-य दन ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-dhamarasiriya upasika-
-
-ya dana [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-The gift of Dhamarasiri (Dharmaśrî ?), a lay worshipper.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_051_inscription_no_51" newLevelForH1="2"></div>

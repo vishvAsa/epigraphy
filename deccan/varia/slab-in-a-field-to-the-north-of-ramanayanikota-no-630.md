@@ -3,23 +3,7 @@ title = "Slab in a field to the north of Rāmanāyanikōṭa (No. 630)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.slab-in-a-field-to-the-north-of-ramanayanikota-no-630`](https://indike.org/pramana/inp.epigraphy.deccan.varia.slab-in-a-field-to-the-north-of-ramanayanikota-no-630) · **Language:** `te`
+- **Published edition:** [No. 630 — (A. R. No. 326 of 1922.)](/epigraphy/corpora/sii/v10/no_630_a_r_no_326_of_1922/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्री [मे]ण्टण्णारॆ . .
-
-[गॊण्ड] कॊडुकु अरिध . मॆ[न्द] चो-
-
-ळ गद[सि] पॊडिचि सुराल[यं] बेगॆ
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrī [mē]ṇṭaṇṇāre . .
-
-[goṇḍa] koḍuku aridha . me[nda] cō-
-
-ḷa gada[si] poḍici surāla[yaṁ] bēge
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_630_a_r_no_326_of_1922" newLevelForH1="2"></div>

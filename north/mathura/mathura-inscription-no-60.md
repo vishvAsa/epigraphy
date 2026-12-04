@@ -3,15 +3,7 @@ title = "Mathurā inscription (No. 60)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.north.mathura.mathura-inscription-no-60`](https://indike.org/pramana/inp.epigraphy.north.mathura.mathura-inscription-no-60) · **Language:** `pra`
+- **Published edition:** [No. 60 — Inscription No. 60](/epigraphy/corpora/ei/v02/no_060_inscription_no_60/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-बुधरखित [कु]——
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-budharakhita [ku]——
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_060_inscription_no_60" newLevelForH1="2"></div>

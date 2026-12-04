@@ -3,35 +3,7 @@ title = "Koṇiḍena inscription of Chōḍa-Mahārāja"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.telugu-coda.konidena-inscription-of-choda-maharaja`](https://indike.org/pramana/inp.epigraphy.deccan.telugu-coda.konidena-inscription-of-choda-maharaja) · **Language:** `te`
+- **Published edition:** [No. 234 — (A. R. No. 370 of 1915.)](/epigraphy/corpora/sii/v10/no_234_a_r_no_370_of_1915/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्रीमन्महामंडलेश्वर
-
-चोडमहाराजुल[दे] . .
-
-लु बॊल्ल[न] श्रीशंख . . .
-
-. रमहादेवरकु अखं-
-
-डदीपमुन किच्चिन [मॆ]ं-
-
-[द]ऱुयि . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrīmanmahāmaṁḍalēśvara
-
-cōḍamahārājula[dē] . .
-
-lu bolla[na] śrīśaṁkha . . .
-
-. ramahādēvaraku akhaṁ-
-
-ḍadīpamuna kiccina [me]ṁ-
-
-[da]ṟuyi . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_234_a_r_no_370_of_1915" newLevelForH1="2"></div>

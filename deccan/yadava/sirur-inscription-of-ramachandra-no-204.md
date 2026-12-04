@@ -3,27 +3,7 @@ title = "Siṟūr inscription of Rāmachandra (No. 204)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.yadava.sirur-inscription-of-ramachandra-no-204`](https://indike.org/pramana/inp.epigraphy.deccan.yadava.sirur-inscription-of-ramachandra-no-204) · **Language:** `kn` · **Date:** 1249
+- **Published edition:** [No. 204 — (B. K. No. 89 of 1927-28)](/epigraphy/corpora/sii/v15/no_204_b_k_no_89_of_1927-28/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-नमस्तुंगशिरश्चुंबिचंद्रचामरचारवॆ त्रै . . . . . .
-
-लस्तंभाय शंभवे॥ स्वस्ति श्रीमतु यादव . . . . . .
-
-जबळप्रौढ प्रतावचक्रवर्त्ति रामचंद्रदेवविजयराज्यो . . . .
-
-६ दमगॆद्
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-namastuṁgaśiraścuṁbicaṁdracāmaracārave trai . . . . . .
-
-lastaṁbhāya śaṁbhavē[||*] svasti śrīmatu yādava . . . . . .
-
-jabaḷaprauḍha pratāvacakravartti rāmacaṁdradēvavijayarājyō . . . .
-
-6 Damaged
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v15/no_204_b_k_no_89_of_1927-28" newLevelForH1="2"></div>

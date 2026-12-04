@@ -3,31 +3,7 @@ title = "Additional Prakrit Inscriptions From Nagarjunikonda - Pillar-inscriptio
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.ikshvaku.additional-prakrit-inscriptions-from-nagarjunikonda-pillar-midf5865`](https://indike.org/pramana/inp.epigraphy.deccan.ikshvaku.additional-prakrit-inscriptions-from-nagarjunikonda-pillar-midf5865) · **Language:** `pra`
+- **Published edition:** [No. 11 — ADDITIONAL PRAKRIT INSCRIPTIONS FROM NAGARJUNIKONDA](/epigraphy/corpora/ei/v21/no_011_additional_prakrit_inscriptions_from_nagarjun/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-... अगिहोत्-[आ]गिथोम-वा[जपेय-] .....
-
-... पदायिस सवथेसु ...
-
-... [वा]सिठीपुतस पुकि[यानं] ...
-
-... इखाकुनं सिरि-वीरपु[रिसदतस] . .
-
-... [अ]पनो उभय-कुलस ...
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-... agihot-[ā]githoma-vā[japeya-] .....
-
-... padāyisa savathesu ...
-
-... [Vā]siṭhīputasa Puki[yānaṁ] ...
-
-... Ikhākunaṁ Siri-Vīrapu[risadatasa] . .
-
-... [a]pano ubhaya-kulasa ...
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v21/no_011_additional_prakrit_inscriptions_from_nagarjun" newLevelForH1="2"></div>

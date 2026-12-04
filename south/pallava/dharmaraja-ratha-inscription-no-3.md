@@ -3,20 +3,7 @@ title = "Dharmarāja-ratha inscription, No. 3"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-3`](https://indike.org/pramana/inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-3) · **Language:** `sa`
+- **Published edition:** [No. 3 — Bijāpur inscription of Dhavala of Hastikuṇḍī](/epigraphy/corpora/ei/v10/no_003_bij_pur_inscription_of_dhavala_of_hastiku/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-भुवनभाजान:
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-bhuvanabhājāna:
-</details>
-
-<details open><summary>Translation (en) — English translation by Hultzsch (1910)</summary>
-
-Bhuvanabhājana (the owner of the world).
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_003_bij_pur_inscription_of_dhavala_of_hastiku" newLevelForH1="2"></div>

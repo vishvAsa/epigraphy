@@ -3,39 +3,7 @@ title = "Tripurantakam, Tripurāntakēśvara temple, west wall — gift of cows,
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.tripurantakam.tripurantakam-on-the-base-of-the-west-wall-of-the-dark-room-4`](https://indike.org/pramana/inp.epigraphy.deccan.tripurantakam.tripurantakam-on-the-base-of-the-west-wall-of-the-dark-room-4) · **Language:** `te` · **Date:** 1261
+- **Published edition:** [No. 394 — (A. R. No. 214 of 1905.)](/epigraphy/corpora/sii/v10/no_394_a_r_no_214_of_1905/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीशकवरुषंबुलु ११८३ गु
-
-नेंटि दुर्मुखिसंवत्सर चैत्रब ६ श
-
-नांटि विषुवुसंक्रांतिनिमित्तमु-
-
-न श्रीत्रिपुरांतक देवरकु इंदुलू-
-
-रि गणपय कॊडुकु गन्नय अखंडदीपा-
-
-न किच्चिनमोदालु २५ वीनिं जेकॊनि गु
-
-. . . . त्रिपुर नित्यतव्यॆलकु नॆयि नडपंग [लवांडु] ||
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīśakavaruṣaṁbulu 1183 gu
-
-nēṁṭi durmukhisaṁvatsara caitraba 6 śa
-
-nāṁṭi viṣuvusaṁkrāṁtinimittamu-
-
-na śrītripurāṁtaka dēvaraku iṁdulū-
-
-ri gaṇapaya koḍuku gannaya akhaṁḍadīpā-
-
-na kiccinamōdālu 25 vīniṁ jēkoni gu
-
-. . . . tripura nityatavyelaku neyi naḍapaṁga [lavāṁḍu] ||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_394_a_r_no_214_of_1905" newLevelForH1="2"></div>

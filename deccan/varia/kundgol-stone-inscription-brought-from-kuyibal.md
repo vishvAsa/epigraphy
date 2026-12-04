@@ -3,23 +3,7 @@ title = "Kundgōḷ stone inscription (brought from Kuyibāḷ)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.kundgol-stone-inscription-brought-from-kuyibal`](https://indike.org/pramana/inp.epigraphy.deccan.varia.kundgol-stone-inscription-brought-from-kuyibal) · **Language:** `kn` · **Date:** 1650
+- **Published edition:** [No. 415 — (B. K. No. 80 of 1938-39)](/epigraphy/corpora/sii/v20/no_415_b_k_no_80_of_1938-39/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्रीम[तु हॊ]कुरी . . . . नायक--
-
-रु कुयिबाळि ग्रामदा मूडणॆ भाग--
-
-दल ठाव [ण्‌]वतकरु . . रिकॆयह-१
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrīma[tu ho]kurī . . . . nāyaka--
-
-ru kuyibāḷi grāmadā mūḍaṇe bhāga--
-
-dala ṭhāva [ṇ‌]vatakaru . . rikeyaha-1
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_415_b_k_no_80_of_1938-39" newLevelForH1="2"></div>

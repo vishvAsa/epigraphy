@@ -3,27 +3,7 @@ title = "Slab set up in front of the temple of Rudrēśvara, Vapphēśvaram (No.
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.kakatiya.slab-set-up-in-front-of-the-temple-of-rudresvara`](https://indike.org/pramana/inp.epigraphy.deccan.kakatiya.slab-set-up-in-front-of-the-temple-of-rudresvara) · **Language:** `te` · **Date:** 1274
+- **Published edition:** [No. 434 — (A. R. No. 179 of 1917.)](/epigraphy/corpora/sii/v10/no_434_a_r_no_179_of_1917/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्री शखवरुषंबुलु ११९६-
-
-गु नेंटि वैशाख शु १ सो | (उत्त) उ त्तरायण संक्रा . . . का-
-
-कतीय्यरुद्र . . . .
-
-ंगारमुनमल्लि नायंकुलु तम निजस्वा
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrī śakhavaruṣaṁbulu 1196-
-
-gu nēṁṭi vaiśākha śu 1 sō | (utta) u ttarāyaṇa saṁkrā . . . kā-
-
-katīyyarudra . . . .
-
-ṁgāramunamalli nāyaṁkulu tama nijasvā
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_434_a_r_no_179_of_1917" newLevelForH1="2"></div>

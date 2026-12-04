@@ -3,31 +3,7 @@ title = "Kurhaṭṭi slab inscription of Siṅghaṇa (No. 186)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.yadava.kurhatti-slab-inscription-of-singhana-no-186`](https://indike.org/pramana/inp.epigraphy.deccan.yadava.kurhatti-slab-inscription-of-singhana-no-186) · **Language:** `kn`
+- **Published edition:** [No. 186 — (B. K. No. 232 of 1928–29)](/epigraphy/corpora/sii/v15/no_186_b_k_no_232_of_1928_29/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[ऒ] स्वस्ति समधिगतपंच . . . . . . . . .
-
-[रं] विष्णु वंशोद्भवं . . . . . . . . .
-
-ळ कळकालिकास . . . . . . . . . . .
-
-णब . . . . . . . . . . . . . .
-
-र्हणदेववरिष . . . . . . . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[O] svasti samadhigatapaṁca . . . . . . . . .
-
-[raṁ] viṣṇu vaṁśōdbhavaṁ . . . . . . . . .
-
-ḷa kaḷakālikāsa . . . . . . . . . . .
-
-ṇaba . . . . . . . . . . . . . .
-
-rhaṇadēvavariṣa . . . . . . . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v15/no_186_b_k_no_232_of_1928_29" newLevelForH1="2"></div>

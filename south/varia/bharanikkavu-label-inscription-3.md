@@ -3,15 +3,7 @@ title = "Bharanikkavu label inscription 3"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.bharanikkavu-label-inscription-3`](https://indike.org/pramana/inp.epigraphy.south.varia.bharanikkavu-label-inscription-3) · **Language:** `ml`
+- **Published edition:** [No. 28 — A few label inscriptions from Bharanikkavu.](/epigraphy/corpora/tas/v07-2/no_028_a_few_label_inscriptions_from_bharanikkavu/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-3 इट्टिक् कुमॆरवैच्चऩार् कट्टळ
-</details>
-
-<details><summary>Original / Transliteration (Taml)</summary>
-
-3 இட்டிக் குமெரவைச்சனார் கட்டள
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v07-2/no_028_a_few_label_inscriptions_from_bharanikkavu" newLevelForH1="2"></div>

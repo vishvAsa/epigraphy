@@ -3,20 +3,7 @@ title = "Dharmarāja-ratha inscription, No. 15"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-15`](https://indike.org/pramana/inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-15) · **Language:** `sa`
+- **Published edition:** [No. 15 — Karamḍāṅḍā inscription of the reign of Kumāragupta](/epigraphy/corpora/ei/v10/no_015_karam_inscription_of_the_reign_of_kum_ragupta/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-विधिः विभ्रान्तः
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-vidhiḥ vibhrāntaḥ
-</details>
-
-<details open><summary>Translation (en) — English translation by Hultzsch (1910)</summary>
-
-Vidhi. Vibhrānta (the passionate).
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_015_karam_inscription_of_the_reign_of_kum_ragupta" newLevelForH1="2"></div>

@@ -3,19 +3,7 @@ title = "Āḷgūr pedestal inscription of the image of Ādinātha-tīrthaṅkar
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.algur-pedestal-inscription-of-the-image-of-adinatha`](https://indike.org/pramana/inp.epigraphy.deccan.varia.algur-pedestal-inscription-of-the-image-of-adinatha) · **Language:** `kn` · **Date:** 1444
+- **Published edition:** [No. 382 — (B.K. No. 48 of 1938-39)](/epigraphy/corpora/sii/v20/no_382_b_k_no_48_of_1938-39/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्री नृपशालिवाह[न] सक [१३]६६वर्ष रक्ताक्षिनाम सं . . . . मा[घो] कृणपक्षे रविवा[र*] आलगुरद
-
-आदिनात्क यॆनमा . . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrī nr̥paśālivāha[na] saka [13]66varṣa raktākṣināma saṁ . . . . mā[ghō] kr̥ṇapakṣē ravivā[ra*] ālagurada
-
-ādinātka yenamā . . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_382_b_k_no_48_of_1938-39" newLevelForH1="2"></div>

@@ -3,19 +3,7 @@ title = "Rāmanhaḷḷi slab boundary stone of god Pamkabbēśvara"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.ramanhalli-slab-boundary-stone-of-god-pamkabbesvara`](https://indike.org/pramana/inp.epigraphy.deccan.varia.ramanhalli-slab-boundary-stone-of-god-pamkabbesvara) · **Language:** `kn` · **Date:** 1350
+- **Published edition:** [No. 372 — (B. K. No. 77 of 1936-37)](/epigraphy/corpora/sii/v20/no_372_b_k_no_77_of_1936-37/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्रीम[त्पंक]ण्णेश्वरदेवर [पो]-
-
-ल वरॆय कल्लु
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrīma[tpaṁka]ṇṇēśvaradēvara [pō]-
-
-la vareya kallu
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_372_b_k_no_77_of_1936-37" newLevelForH1="2"></div>

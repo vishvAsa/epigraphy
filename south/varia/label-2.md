@@ -3,15 +3,7 @@ title = "Cape Comorin, tablet — label mentioning Tevaṅ kaṉṉiyara paraka�
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.label-2`](https://indike.org/pramana/inp.epigraphy.south.varia.label-2) · **Language:** `ta` · **Date:** 1649
+- **Published edition:** [No. 2 — Revised Text of the Kaviyur Inscription of Kali 4052.](/epigraphy/corpora/tas/v05/no_002_revised_text_of_the_kaviyur_inscription_of_ka/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-२ तॆवङ् कऩ्ऩियर परकऩ्
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-2 tevaṅ kaṉṉiyara parakaṉ
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v05/no_002_revised_text_of_the_kaviyur_inscription_of_ka" newLevelForH1="2"></div>

@@ -3,23 +3,7 @@ title = "An inscription in the Kunnursalai temple"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.an-inscription-in-the-kunnursalai-temple`](https://indike.org/pramana/inp.epigraphy.south.varia.an-inscription-in-the-kunnursalai-temple) · **Language:** `ta`
+- **Published edition:** [No. 16 — An inscription in the Kunnursalai temple](/epigraphy/corpora/tas/v07-2/no_016_an_inscription_in_the_kunnursalai_temple/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-हसि स्री नऱैक्काट्टूर्च् चात्तङ् कॊ-
-
-विन्तऩुङ् कण्टञ् चात्तऩुम् पटुप्पि-
-
-च्च त[ळि] .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-hasi srī naṟaikkāṭṭūrc cāttaṅ ko-
-
-vintaṉuṅ kaṇṭañ cāttaṉum paṭuppi-
-
-cca ta[ḷi] .
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v07-2/no_016_an_inscription_in_the_kunnursalai_temple" newLevelForH1="2"></div>

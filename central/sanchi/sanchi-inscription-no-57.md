@@ -3,24 +3,7 @@ title = "Sānchi inscription No. 57"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-inscription-no-57`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-inscription-no-57) · **Language:** `pra`
+- **Published edition:** [No. 57 — Inscription No. 57](/epigraphy/corpora/ei/v02/no_057_inscription_no_57/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-ब[ध]कस कुररस भिखु—
-
-दनं ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-ba[dha]kasa kurarasa bhikhu—
-
-danaṃ [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-The gift of the Badhaka (?) (Baddhaka), a monk of Kurara.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_057_inscription_no_57" newLevelForH1="2"></div>

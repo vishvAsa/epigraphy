@@ -3,55 +3,7 @@ title = "Vēmūru pillar inscription of Śaka 1050"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.vemuru-pillar-inscription-of-saka-1050`](https://indike.org/pramana/inp.epigraphy.deccan.varia.vemuru-pillar-inscription-of-saka-1050) · **Language:** `te` · **Date:** 1128
+- **Published edition:** [No. 86 — Inscription No. 86](/epigraphy/corpora/sii/v10/no_086_inscription_no_86/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्री शकवरुषंबु-
-
-लु १[०]५[०] गु नें-
-
-टि आषाढ शुद्ध पंचमियु गुरुवार-
-
-मु नांडु वेमूरु ना-
-
-यकुलु तमकु धम्मुँ-
-
-वुगा रामेश्वरम-
-
-हादेवर अखंडदीप-
-
-मुनकुं बॆट्टिन १०गद .
-
-. . शेस त्रिगडिय .
-
-युनि कॊडुकु काप . .
-
-. . तपो . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrī śakavaruṣaṁbu-
-
-lu 1[0]5[0] gu nēṁ-
-
-ṭi āṣāḍha śuddha paṁcamiyu guruvāra-
-
-mu nāṁḍu vēmūru nā-
-
-yakulu tamaku dhammum̐-
-
-vugā rāmēśvarama-
-
-hādēvara akhaṁḍadīpa-
-
-munakuṁ beṭṭina 10gada .
-
-. . śēsa trigaḍiya .
-
-yuni koḍuku kāpa . .
-
-. . tapō . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_086_inscription_no_86" newLevelForH1="2"></div>

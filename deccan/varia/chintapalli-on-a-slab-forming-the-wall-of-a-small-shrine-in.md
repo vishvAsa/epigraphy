@@ -3,63 +3,7 @@ title = "Chintapalli, Doḍḍa Mallēśvara temple, slab — gift of land, Ś. 
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.chintapalli-on-a-slab-forming-the-wall-of-a-small-shrine-in`](https://indike.org/pramana/inp.epigraphy.deccan.varia.chintapalli-on-a-slab-forming-the-wall-of-a-small-shrine-in) · **Language:** `te` · **Date:** 1241
+- **Published edition:** [No. 294 — (A. R. No. 562 of 1909.)](/epigraphy/corpora/sii/v10/no_294_a_r_no_562_of_1909/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीमतु शकवरुषं-
-
-बुलु ११[६]३ नेंटि प्लवसंव-
-
-त्सर फाल्गुण शुद्ध . . . .
-
-. . . चिंतपल्लि मूल
-
-स्थानमु मल्लिनाथ देवरकु नगॆल
-
-भक्तुलु
-
-तॊ ९ इल्लॆगिब्लॆ
-
-नागेशरमु पडुमट
-
-मगू लमे . नु ओ
-
-विरा[न]कु पॆट्टिन ख १ तम्मि
-
-. विजय्यल निलिपिना-
-
-डु . . . .
-
-. . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīmatu śakavaruṣaṁ-
-
-bulu 11[6]3 nēṁṭi plavasaṁva-
-
-tsara phālguṇa śuddha . . . .
-
-. . . ciṁtapalli mūla
-
-sthānamu mallinātha dēvaraku nagela
-
-bhaktulu
-
-to 9 Illegible
-
-nāgēśaramu paḍumaṭa
-
-magū lamē . nu ō
-
-virā[na]ku peṭṭina kha 1 tammi
-
-. vijayyala nilipinā-
-
-ḍu . . . .
-
-. . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_294_a_r_no_562_of_1909" newLevelForH1="2"></div>

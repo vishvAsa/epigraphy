@@ -3,35 +3,7 @@ title = "Arjuṇgi slab marking boundary of fields"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.arjungi-slab-marking-boundary-of-fields`](https://indike.org/pramana/inp.epigraphy.deccan.varia.arjungi-slab-marking-boundary-of-fields) · **Language:** `kn` · **Date:** 1599
+- **Published edition:** [No. 406 — (B. K. No. 8 of 1937-38)](/epigraphy/corpora/sii/v20/no_406_b_k_no_8_of_1937-38/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-[स्य्म्बॊल्] श्रीमतु अर्र्जु-
-
-निगॆय दक्षणदा
-
-हॊलद मारिसिंगॆ-
-
-नहळिय उत्तर-
-
-द हॊलद सीमॆ
-
-य शासनद कल्लु
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-[SYMBOL] śrīmatu arrju-
-
-nigeya dakṣaṇadā
-
-holada mārisiṁge-
-
-nahaḷiya uttara-
-
-da holada sīme
-
-ya śāsanada kallu
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_406_b_k_no_8_of_1937-38" newLevelForH1="2"></div>

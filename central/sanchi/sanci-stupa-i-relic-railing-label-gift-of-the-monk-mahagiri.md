@@ -3,20 +3,7 @@ title = "Sāñcī Stūpa I relic/railing label: gift of the monk Mahāgiri (No. 
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-the-monk-mahagiri`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanci-stupa-i-relic-railing-label-gift-of-the-monk-mahagiri) · **Language:** `pra`
+- **Published edition:** [No. 62 — Inscription No. 62](/epigraphy/corpora/ei/v02/no_062_inscription_no_62/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-महागिरिनो भिकुनो दानं ।
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-mahāgirino bhikuno dānaṃ [|*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Bühler (1894)</summary>
-
-“The gift of the monk Mahâgiri.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_062_inscription_no_62" newLevelForH1="2"></div>

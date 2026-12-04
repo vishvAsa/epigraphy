@@ -3,20 +3,7 @@ title = "Sanchi Stūpa inscription No. 70"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-inscription-no-70`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-inscription-no-70) · **Language:** `pra`
+- **Published edition:** [No. 70 — Inscription No. 70](/epigraphy/corpora/ei/v02/no_070_inscription_no_70/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-सोणसिरिय भिखुनिय दानं ॥
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-soṇasiriya bhikhuniya dānaṃ [||*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-The gift of the nun Soṇasiri (Suvarṇaśrī).
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_070_inscription_no_70" newLevelForH1="2"></div>

@@ -3,27 +3,7 @@ title = "Lakshmēśvar stone inscription near Agastya-tīrtha (No. 420)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.lakshmesvar.lakshmesvar-stone-inscription-near-agastya-tirtha-no-420`](https://indike.org/pramana/inp.epigraphy.deccan.lakshmesvar.lakshmesvar-stone-inscription-near-agastya-tirtha-no-420) · **Language:** `kn`
+- **Published edition:** [No. 420 — (B. K. No. 49 of 1935-36)](/epigraphy/corpora/sii/v20/no_420_b_k_no_49_of_1935-36/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-चॆळुलुर सुकद चॆलुडद रासयन
-
-मग तिंमण अगात्तिपुरद राम_
-
-च[ं*]द्रदेवर प्रति(यि)ष्टॆय
-
-मडिदनु ||
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-ceḷulura sukada celuḍada rāsayana
-
-maga tiṁmaṇa agāttipurada rāma_
-
-ca[ṁ*]dradēvara prati(yi)ṣṭeya
-
-maḍidanu ||
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_420_b_k_no_49_of_1935-36" newLevelForH1="2"></div>

@@ -3,15 +3,7 @@ title = "Epigraphic Notes - Xiv. The Ellore plates of Dēvavarman, the Kanteru g
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.salankayana.epigraphic-notes-xiv-the-ellore-plates-of-devavarman-the`](https://indike.org/pramana/inp.epigraphy.deccan.salankayana.epigraphic-notes-xiv-the-ellore-plates-of-devavarman-the) · **Language:** `pra`
+- **Published edition:** [No. 39 — EPIGRAPHIC NOTES](/epigraphy/corpora/ei/v24/no_039_epigraphic_notes/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-मुदुड(ड ?), मुतुड.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-Muduḍa(ḍa ?), Mutuḍa.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v24/no_039_epigraphic_notes" newLevelForH1="2"></div>

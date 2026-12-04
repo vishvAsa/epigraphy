@@ -3,31 +3,7 @@ title = "Vijayawada: on the front of the smaller shrine in the conserved Rāmān
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.vijayawada.vijayawada-on-the-front-of-the-smaller-shrine-in-the`](https://indike.org/pramana/inp.epigraphy.deccan.vijayawada.vijayawada-on-the-front-of-the-smaller-shrine-in-the) · **Language:** `te`
+- **Published edition:** [No. 38 — Inscription No. 38](/epigraphy/corpora/sii/v10/no_038_inscription_no_38/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्री ऊ . . . मुनि
-
-श्री ड . . . श्य . . . .
-
-. . र्थि .
-
-. . . रात . . .
-
-. . . ळ्ळ . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrī ū . . . muni
-
-śrī ḍa . . . śya . . . .
-
-. . rthi .
-
-. . . rāta . . .
-
-. . . ḷḷa . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_038_inscription_no_38" newLevelForH1="2"></div>

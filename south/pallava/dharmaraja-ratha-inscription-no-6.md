@@ -3,20 +3,7 @@ title = "Dharmarāja-ratha inscription, No. 6"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-6`](https://indike.org/pramana/inp.epigraphy.south.pallava.dharmaraja-ratha-inscription-no-6) · **Language:** `sa`
+- **Published edition:** [No. 6 — Inscription No. 6](/epigraphy/corpora/ei/v10/no_006_inscription_no_6/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्थिरभक्ति: मदनाभिराम: विधि[:*]
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-sthirabhakti: madanābhirāma: vidhi[:*]
-</details>
-
-<details open><summary>Translation (en) — English translation by Hultzsch (1910)</summary>
-
-Sthirabhakti (he whose devotion is firm). Madanābhirāma (he who is as handsome as Love). Vidhi.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_006_inscription_no_6" newLevelForH1="2"></div>

@@ -3,35 +3,7 @@ title = "Banavāsi pillar in the Vīrabhadradēva shrine: record of Sadāśivar�
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.keladi.banavasi-pillar-in-the-virabhadradeva-shrine-record-of`](https://indike.org/pramana/inp.epigraphy.deccan.keladi.banavasi-pillar-in-the-virabhadradeva-shrine-record-of) · **Language:** `kn` · **Date:** 1549
+- **Published edition:** [No. 256 — (B. K. No. 132 of 1935-36)](/epigraphy/corpora/sii/v20/no_256_b_k_no_132_of_1935-36/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-श्री जयवरुषद शिवयोग विनि-
-
-यमदि ध्यानवनु माडॆ दिक्कृतिस-
-
-हितं सयदि सदाशिवलिंगनु
-
-दयदिं प्रत्यक्षवाद कनकावतियॊ-
-
-ळ् ||१|| श्री सोदे सदाशिवराजे-
-
-ंद्रर बंनाह || श्री श्री श्री
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-śrī jayavaruṣada śivayōga vini-
-
-yamadi dhyānavanu māḍe dikkr̥tisa-
-
-hitaṁ sayadi sadāśivaliṁganu
-
-dayadiṁ pratyakṣavāda kanakāvatiyo-
-
-ḷ ||1|| śrī sōdē sadāśivarājē-
-
-ṁdrara baṁnāha || śrī śrī śrī
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_256_b_k_no_132_of_1935-36" newLevelForH1="2"></div>

@@ -3,54 +3,7 @@ title = "Hipparagi inscription of Śaka 1566 (No. 410)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.hipparagi-inscription-of-saka-1566-no-410`](https://indike.org/pramana/inp.epigraphy.deccan.varia.hipparagi-inscription-of-saka-1566-no-410) · **Language:** `mr` · **Date:** 1644
+- **Published edition:** [No. 410 — Inscription No. 410](/epigraphy/corpora/sii/v20/no_410_inscription_no_410/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्री नृपशळीवाहन
-
-शके १५६६ तरणनाम संवछारे [श्रा] -
-
-वण शुधा पाड[वा] शुकरवरे . . ळे
-
-कपईन सपन्न दीयते नाम घाघडे
-
-काधरी नमजदवतु घापडीतनी
-
-. वत्तौ जो कोडो पडी तना -
-
-[या]द्व जेघण गैदव कथापगा .
-
-द् सामस्त प्रज मै जेही परगण
-
-ळद् . . . . . . .
-
-नगए धीयन ळण . . रजमोमा
-
-ईंचमधरुये . . . . दर
-
-लुघचीळे . . डोगोरे जी -
-
-ठीका . दमेदेवकुडी शीमारहळव केळेण -
-
-जमीन धाक मनमेळी . कदी मजुने
-
-पाजवरी . डोयेक . महसुळ राजतक -
-
-सीमं दीववई देवेन [य]यतीवग . कु -
-
-ळ घघुव सदीळवार गडनर गुनदेवे या -
-
-प्रो प्रमाणेनुमह . . मीहा[ण] पुळेसत
-
-मळा तो सीदीळ से कीदीं मधु
-
-करून . . जया . . पस्तर कोण
-
-ईंशीकीळ . यमासीघरे जैवेगद
-
-सहईनम पत्र सई स्वहस्तनी मजी
-
-मंतरस कुळकरणी . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v20/no_410_inscription_no_410" newLevelForH1="2"></div>

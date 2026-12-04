@@ -3,39 +3,7 @@ title = "Pedda Tippasamudram hero stone (No. 641)"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.deccan.varia.pedda-tippasamudram-hero-stone-no-641`](https://indike.org/pramana/inp.epigraphy.deccan.varia.pedda-tippasamudram-hero-stone-no-641) · **Language:** `te`
+- **Published edition:** [No. 641 — (A. R. No. 535 of 1906.)](/epigraphy/corpora/sii/v10/no_641_a_r_no_535_of_1906/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-स्वस्ति श्रीस्वै . . .
-
-राजुल कॊडुकु .
-
-मगन्तु मद[ं]बुरि . . .
-
-मदवुन्तु .
-
-महाराजुल य . . .
-
-पॊडिचि पडि[यॆ] . . .
-
-कर्ल . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-svasti śrīsvai . . .
-
-rājula koḍuku .
-
-magantu mada[ṁ]buri . . .
-
-madavuntu .
-
-mahārājula ya . . .
-
-poḍici paḍi[ye] . . .
-
-karla . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/sii/v10/no_641_a_r_no_535_of_1906" newLevelForH1="2"></div>

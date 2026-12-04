@@ -3,15 +3,7 @@ title = "Utmanzai Lamp Inscription IN Kharoshthi"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.northwest.malakand-agency.utmanzai-lamp-inscription-in-kharoshthi`](https://indike.org/pramana/inp.epigraphy.northwest.malakand-agency.utmanzai-lamp-inscription-in-kharoshthi) · **Language:** `pra`
+- **Published edition:** [No. 46 — UTMANZAI LAMP INSCRIPTION IN KHAROSHTHI](/epigraphy/corpora/ei/v23/no_046_utmanzai_lamp_inscription_in_kharoshthi/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-ल्.१ थुवमि दनमुखे ग्रम-थुवमि सगरक्स्हिदस दनमुखे.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-L.1 Thuvami danamukhe Grama-thuvami Sagarakshidasa danamukhe.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v23/no_046_utmanzai_lamp_inscription_in_kharoshthi" newLevelForH1="2"></div>

@@ -3,15 +3,7 @@ title = "Brahmi Inscriptions of the Scythian Period - No. 13"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.unlocated.varia.brahmi-inscriptions-of-the-scythian-period-no-13`](https://indike.org/pramana/inp.epigraphy.unlocated.varia.brahmi-inscriptions-of-the-scythian-period-no-13) · **Language:** `sa`
+- **Published edition:** [No. 23 — New Brāhmī inscriptions of the Scythian Period](/epigraphy/corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-अ.. . . . . ञवन्[ए] श्रिकन्दो (?) स्तके [व्]इहारे ककटिकानं पछनः नियतक . नाञ (?) त्रवस्तुस्सि संक्कालयितव्यः संघप्रकितेहि व्यवहारिहि [उ]प[ठ]. . . . . . . . . ब्. १ [बु*]द्[ध]रक्स्हित—जिवशिरि—बुद्धदास—सङ्घरक्स्हित्[अ] २ धर्म्मवर्म्म बुद्ध . . सु[खा] ल . . . . . . .
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-A.. . . . . ñavan[ē] Śrikandō (?) stakē [v]ihārē Kakaṭikānaṁ pachanaḥ niyataka . nāña (?) travastussi saṁkkālayitavyaḥ Saṁghaprakitēhi vyavahārihi [u]pa[ṭha]. . . . . . . . . B. 1 [Bu*]d[dha]rakshita—Jivaśiri—Buddhadāsa—Saṅgharakshit[a] 2 Dharmmavarmma Buddha . . su[khā] la . . . . . . .
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period" newLevelForH1="2"></div>

@@ -3,31 +3,7 @@ title = "A fragment dated in Kollam 592"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.south.varia.a-fragment-dated-in-kollam-592`](https://indike.org/pramana/inp.epigraphy.south.varia.a-fragment-dated-in-kollam-592) · **Language:** `ta` · **Date:** 1416
+- **Published edition:** [No. 20 — A fragment dated in Kollam 592](/epigraphy/corpora/tas/v06/no_020_a_fragment_dated_in_kollam_592/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-कॊल्लम्
-
-रुळकूय:उ ळु मि-
-
-तुऩ ञायि-
-
-ऱु उय:उ उ ना-
-
-यिऩार् इरा-
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-kollam
-
-ruḷakūya:u ḷu mi-
-
-tuṉa ñāyi-
-
-ṟu uya:u u nā-
-
-yiṉār irā-
-</details>
+<div class="js_include" url="/epigraphy/corpora/tas/v06/no_020_a_fragment_dated_in_kollam_592" newLevelForH1="2"></div>

@@ -3,20 +3,7 @@ title = "Sanchi Stupa I inscription: gift of the mother of Asāḍa (No. 72 = C.
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-gift-of-the-mother-of-asada-no`](https://indike.org/pramana/inp.epigraphy.central.sanchi.sanchi-stupa-i-inscription-gift-of-the-mother-of-asada-no) · **Language:** `pra`
+- **Published edition:** [No. 72 — Inscription No. 72](/epigraphy/corpora/ei/v02/no_072_inscription_no_72/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-अरापाना असाडस मातु दानं [। * ] ८०
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-arāpānā asāḍasa mātu dānaṃ [| * ] 80
-</details>
-
-<details open><summary>Translation (en) — English translation by Burgess (1894)</summary>
-
-“The gift of Asâḍa’s (Ashâdha’s) mother, from Arâpâna.”
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v02/no_072_inscription_no_72" newLevelForH1="2"></div>

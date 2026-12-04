@@ -3,15 +3,7 @@ title = "Brahmi Inscriptions of the Scythian Period - No. 16"
 unicode_script = "devanagari"
 +++
 
-
 - **Pramāṇa:** [`inp.epigraphy.north.bareilly.brahmi-inscriptions-of-the-scythian-period-no-16`](https://indike.org/pramana/inp.epigraphy.north.bareilly.brahmi-inscriptions-of-the-scythian-period-no-16) · **Language:** `sa`
+- **Published edition:** [No. 23 — New Brāhmī inscriptions of the Scythian Period](/epigraphy/corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period/)
 
-<details open><summary>मूलम् (देवनागरी)</summary>
-
-१. . . . . . णक गण (?) धनंयनस्य त . . . अय[ये]. . . [ये अ]ध्[इ]छ्छ्हत्रकये . . . . ,* २. [निवर्*]तना.
-</details>
-
-<details><summary>Original / Transliteration (Latn)</summary>
-
-1. . . . . . ṇaka gaṇa (?) Dhanaṁyanasya ta . . . aya[yē]. . . [yē A]dh[i]chchhatrakayē . . . . ,* 2. [nivar*]tanā.
-</details>
+<div class="js_include" url="/epigraphy/corpora/ei/v10/no_023_new_br_hm_inscriptions_of_the_scythian_period" newLevelForH1="2"></div>
