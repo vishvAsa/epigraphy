@@ -1,4 +1,4 @@
 +++
-title = "+Arie"
+title = "+Annual Report on Indian Epigraphy (ARIE)"
 unicode_script = "devanagari"
 +++
