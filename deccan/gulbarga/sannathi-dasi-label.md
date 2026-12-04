@@ -1,0 +1,17 @@
++++
+title = "Sannathi .......dāsi Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.gulbarga.sannathi-dasi-label`](https://indike.org/pramana/inp.epigraphy.deccan.gulbarga.sannathi-dasi-label) · **Language:** `pra` · **Date:** 150
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+.......दासि.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+.......dāsi.
+</details>
