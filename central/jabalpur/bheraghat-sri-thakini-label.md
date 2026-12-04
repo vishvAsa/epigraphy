@@ -1,0 +1,17 @@
++++
+title = "Bhērāghāṭ śrī-Thakini Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.jabalpur.bheraghat-sri-thakini-label`](https://indike.org/pramana/inp.epigraphy.central.jabalpur.bheraghat-sri-thakini-label) · **Language:** `sa` · **Date:** 850
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+श्री-थकिनि.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+śrī-Thakini.
+</details>

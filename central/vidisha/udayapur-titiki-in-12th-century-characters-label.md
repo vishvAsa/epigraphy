@@ -1,0 +1,17 @@
++++
+title = "Udayapūr Titīkī. In 12th century characters Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.vidisha.udayapur-titiki-in-12th-century-characters-label`](https://indike.org/pramana/inp.epigraphy.central.vidisha.udayapur-titiki-in-12th-century-characters-label) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+तितीकी.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Titīkī.
+</details>

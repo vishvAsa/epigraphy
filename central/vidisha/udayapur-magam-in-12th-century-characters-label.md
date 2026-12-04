@@ -1,0 +1,17 @@
++++
+title = "Udayapūr Māgaṁ. In 12th century characters Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.vidisha.udayapur-magam-in-12th-century-characters-label`](https://indike.org/pramana/inp.epigraphy.central.vidisha.udayapur-magam-in-12th-century-characters-label) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+मागं.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Māgaṁ.
+</details>

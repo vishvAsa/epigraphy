@@ -1,0 +1,17 @@
++++
+title = "Udayapūr A[bha] agaṁ. In 12th century characters Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.vidisha.udayapur-a-bha-agam-in-12th-century-characters-label`](https://indike.org/pramana/inp.epigraphy.central.vidisha.udayapur-a-bha-agam-in-12th-century-characters-label) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+अ[भ] अगं.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+A[bha] agaṁ.
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Udayapūr Mayala[ṇa]. In 12th century characters Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.vidisha.udayapur-mayala-na-in-12th-century-characters-label`](https://indike.org/pramana/inp.epigraphy.central.vidisha.udayapur-mayala-na-in-12th-century-characters-label) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+मयल[ण].
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Mayala[ṇa].
+</details>

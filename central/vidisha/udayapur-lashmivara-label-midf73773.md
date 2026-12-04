@@ -1,0 +1,17 @@
++++
+title = "Udayapūr Lashmīvara Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.central.vidisha.udayapur-lashmivara-label-midf73773`](https://indike.org/pramana/inp.epigraphy.central.vidisha.udayapur-lashmivara-label-midf73773) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+लस्ह्मीवर.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Lashmīvara.
+</details>
