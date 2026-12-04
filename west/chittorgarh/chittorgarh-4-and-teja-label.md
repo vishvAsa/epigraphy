@@ -1,0 +1,17 @@
++++
+title = "Chittōrgarh 4 and Tējā Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.west.chittorgarh.chittorgarh-4-and-teja-label`](https://indike.org/pramana/inp.epigraphy.west.chittorgarh.chittorgarh-4-and-teja-label) · **Language:** `sa` · **Date:** 1550
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+४ अन्द् तेजा.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+4 and Tējā.
+</details>

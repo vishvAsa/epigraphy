@@ -1,0 +1,17 @@
++++
+title = "Chittorgarh Śaktiḥ║ Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.west.chittorgarh.chittorgarh-saktih-label`](https://indike.org/pramana/inp.epigraphy.west.chittorgarh.chittorgarh-saktih-label) · **Language:** `sa` · **Date:** 1450
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+शक्तिः║
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Śaktiḥ║
+</details>

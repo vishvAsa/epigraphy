@@ -1,0 +1,17 @@
++++
+title = "Chittōrgarh Pagha Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.west.chittorgarh.chittorgarh-pagha-label`](https://indike.org/pramana/inp.epigraphy.west.chittorgarh.chittorgarh-pagha-label) · **Language:** `sa` · **Date:** 1550
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+पघ.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+Pagha.
+</details>

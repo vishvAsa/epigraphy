@@ -1,0 +1,16 @@
++++
+title = "Inscriptions From Northern Gujarat - No. Ix"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.west.patan.inscriptions-from-northern-gujarat-no-ix`](https://indike.org/pramana/inp.epigraphy.west.patan.inscriptions-from-northern-gujarat-no-ix) · **Language:** `sa` · **Date:** 1154
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+। संवत् १२११ वर्षे वैशाखे शुदि ५ वर_
+
+हडा [थानभ] मा _ तथा माय _ _[थरि] सो [क] स
+
+मताल सा _ _ धव _ श्रीत्रि [पुर] सदेव कारापित . . . . . .
+</details>
