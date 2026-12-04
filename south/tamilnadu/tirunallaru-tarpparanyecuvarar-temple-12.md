@@ -1,0 +1,32 @@
++++
+title = "Tirunaḷḷāṟu, Tarppāraṇyēcuvarar temple, time of Kulottuṅga I, year 30"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.tamilnadu.tirunallaru-tarpparanyecuvarar-temple-12`](https://indike.org/pramana/inp.epigraphy.south.tamilnadu.tirunallaru-tarpparanyecuvarar-temple-12) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+स्वस्ति श्री ... ...
+
+...
+
+...
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+svasti śrī ... ...
+
+...
+
+...
+</details>
+
+<details open><summary>Translation (en) — English translation by Emmanuel Francis</summary>
+
+Prosperity! Fortune!
+[meykkīrtti of Kulottuṅga I Cōḻa]
+30th year of ...
+</details>

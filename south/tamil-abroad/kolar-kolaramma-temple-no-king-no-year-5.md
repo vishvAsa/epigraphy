@@ -1,0 +1,12 @@
++++
+title = "Kōlār, Kōlārammā temple, no king, no year"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.tamil-abroad.kolar-kolaramma-temple-no-king-no-year-5`](https://indike.org/pramana/inp.epigraphy.south.tamil-abroad.kolar-kolaramma-temple-no-king-no-year-5) · **Language:** `ta`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+...
+</details>

@@ -1,0 +1,17 @@
++++
+title = "Koḍumaṇal tata Label"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.south.thanjavur.kodumanal-tata-label-midf79146`](https://indike.org/pramana/inp.epigraphy.south.thanjavur.kodumanal-tata-label-midf79146) · **Language:** `ta` · **Date:** -150
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+तत.
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+tata.
+</details>
