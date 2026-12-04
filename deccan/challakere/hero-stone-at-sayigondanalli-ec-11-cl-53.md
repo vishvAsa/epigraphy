@@ -1,0 +1,17 @@
++++
+title = "Hero stone at Sayigondanalli (EC 11 Cl 53)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.deccan.challakere.hero-stone-at-sayigondanalli-ec-11-cl-53`](https://indike.org/pramana/inp.epigraphy.deccan.challakere.hero-stone-at-sayigondanalli-ec-11-cl-53) · **Language:** `kn`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+१ मदिवाळवीरदेवैय्यनू |
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+1 madivāḷavīradēvaiyyanū |
+</details>
