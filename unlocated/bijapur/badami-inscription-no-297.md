@@ -1,0 +1,17 @@
++++
+title = "Bādāmi inscription (No. 297)"
+unicode_script = "devanagari"
++++
+
+
+- **Pramāṇa:** [`inp.epigraphy.unlocated.bijapur.badami-inscription-no-297`](https://indike.org/pramana/inp.epigraphy.unlocated.bijapur.badami-inscription-no-297) · **Language:** `und`
+
+<details open><summary>मूलम् (देवनागरी)</summary>
+
+⟨०⟩ श्री [·अजन्]
+</details>
+
+<details><summary>Original / Transliteration (Latn)</summary>
+
+⟨0⟩ śrī [·ajan]
+</details>
